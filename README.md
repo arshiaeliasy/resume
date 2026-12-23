@@ -10,6 +10,7 @@
   <li><a href="https://arshiaeliasy.github.io/resume/"><strong>مشاهدهٔ نسخهٔ وب</strong></a></li>
   <li><a href="https://arshiaeliasy.github.io/resume/Arshia-Elyasi-CV.pdf"><strong>دانلود PDF</strong> (دوصفحه‌ای)</a></li>
   <li><a href="https://arshiaeliasy.github.io/resume/Arshia-Elyasi-CV-FA.docx"><strong>دانلود DOCX قابل ویرایش</strong></a></li>
+  <li><a href="https://arshiaeliasy.github.io/resume/CS50x.pdf"><strong>دانلود مدرک CS50x دانشگاه هاروارد (PDF)</strong></a></li>
   <li><a href="https://cs50.harvard.edu/certificates/47db6ae1-c90c-479f-ac80-2224866e0c38"><strong>مشاهده و تأیید مدرک CS50x هاروارد</strong></a></li>
 </ul>
 
