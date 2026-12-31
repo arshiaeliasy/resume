@@ -3,20 +3,38 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>ارشیا الیاسی — توسعه‌دهنده‌ی پایتون، هوش مصنوعی و وب</title>
-  <meta name="description" content="ارشیا الیاسی؛ دانشجوی پزشکی و توسعه‌دهنده‌ی پایتون و هوش مصنوعی. بات تلگرام، بک‌اند و API، پروژه‌های کاربردی هوش مصنوعی و ابزارهای وب آفلاین؛ با کد تست‌شده، امن و مستند.">
-  <meta name="theme-color" content="#11130f">
+  <title>ارشیا الیاسی — کالبدِ کد | پزشکی × مهندسی نرم‌افزار</title>
+  <meta name="description" content="رزومه‌ی سه‌بعدی و تعاملی ارشیا الیاسی؛ دانشجوی پزشکی و توسعه‌دهنده‌ی پایتون، هوش مصنوعی و وب. نمونه‌کارهای واقعی، اعداد قابل بررسی و محصولاتی که تست دارند.">
+  <meta name="author" content="Arshia Elyasi">
+  <meta name="theme-color" content="#071a17">
+  <meta name="color-scheme" content="dark light">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="fa_IR">
-  <meta property="og:title" content="ارشیا الیاسی — ایده‌ات را می‌گیرم، محصول تحویل می‌دهم.">
-  <meta property="og:description" content="نمونه‌کارهای واقعی ارشیا الیاسی: شارکوت، سامانه‌ی نوبت‌دهی مطب، عامل هوشمند چهاردر‌ردیف، محاسبه‌گر معدل پزشکی و بات‌های تلگرام.">
+  <meta property="og:title" content="ارشیا الیاسی — مسئله را تشخیص می‌دهم، محصول را می‌سازم.">
+  <meta property="og:description" content="رزومه‌ی سه‌بعدی ارشیا الیاسی: شارکوت، سامانه‌ی نوبت‌دهی مطب، عامل چهاردر‌ردیف، بات‌های تلگرام و ابزارهای وب آفلاین.">
   <meta property="og:url" content="https://arshiaeliasy.github.io/resume/">
   <meta property="og:image" content="https://arshiaeliasy.github.io/resume/assets/portrait-square.jpg">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="canonical" href="https://arshiaeliasy.github.io/resume/">
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <script>document.documentElement.classList.add('js');</script>
+  <link rel="stylesheet" href="assets/fonts/fonts.css">
   <link rel="stylesheet" href="styles.css">
+  <script src="assets/vendor/three.min.js" defer></script>
   <script src="script.js" defer></script>
+  <noscript>
+    <style>
+      .loader, .hero-webgl, .hero-orbit-cards, .orbit-zoom, .site-header, .cursor-glow { display: none !important; }
+      [data-reveal] { opacity: 1 !important; transform: none !important; }
+      .faq-a { grid-template-rows: 1fr !important; }
+      .deck-card { position: relative !important; transform: none !important; opacity: 1 !important; visibility: visible !important; inset: auto !important; }
+      .deck-stage { position: static !important; height: auto !important; transform: none !important; perspective: none !important; }
+      .deck-viewport { height: auto !important; }
+      .deck-card + .deck-card { margin-top: 24px; }
+      .deck-controls, .deck-meta { display: none !important; }
+      .marquee-track { animation: none !important; }
+    </style>
+  </noscript>
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -33,7 +51,7 @@
   }
   </script>
 </head>
-<body>
+<body class="is-loading">
   <a class="skip-link" href="#main">رفتن به محتوای اصلی</a>
 
   <svg class="sprite" aria-hidden="true" focusable="false">
@@ -50,43 +68,61 @@
       <symbol id="i-copy" viewBox="0 0 24 24"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h3"/></symbol>
       <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12 4.5 4.5L19 7"/></symbol>
       <symbol id="i-asterisk" viewBox="0 0 24 24"><path d="M12 3v18M4.2 7.5l15.6 9M19.8 7.5l-15.6 9"/></symbol>
+      <symbol id="i-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></symbol>
+      <symbol id="i-zoom" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 4.5 4.5M10.5 7.75v5.5M7.75 10.5h5.5"/></symbol>
     </defs>
   </svg>
 
+  <div class="loader" id="loader" aria-hidden="true">
+    <div class="loader-inner">
+      <span class="loader-tag" dir="ltr">AE / CODE ANATOMY — 2026</span>
+      <span class="loader-word">کالبدِ کد</span>
+      <span class="loader-count"><b id="loader-count" dir="ltr">0</b><i>%</i></span>
+    </div>
+    <div class="loader-bar"><i id="loader-bar"></i></div>
+  </div>
+
+  <div class="scroll-progress" aria-hidden="true"><i id="scroll-progress"></i></div>
+
   <header class="site-header" id="site-header">
-    <div class="header-progress" aria-hidden="true"><span id="scroll-progress"></span></div>
-    <div class="header-inner">
+    <div class="wrap header-inner">
       <a class="brand" href="#top" aria-label="ارشیا الیاسی — بازگشت به ابتدای صفحه">
-        <span class="brand-mark" aria-hidden="true">AE<i></i></span>
+        <span class="brand-mark" aria-hidden="true"><b>AE</b><i></i></span>
         <span class="brand-text"><strong>ارشیا الیاسی</strong><small dir="ltr">PYTHON · AI · WEB</small></span>
       </a>
       <nav class="main-nav" aria-label="ناوبری اصلی">
         <a href="#work">کارها</a>
+        <a href="#proof">عددها</a>
         <a href="#services">خدمات</a>
         <a href="#process">روش کار</a>
         <a href="#about">درباره من</a>
-        <a href="#faq">سؤال‌ها</a>
+        <a href="#archive">آرشیو</a>
       </nav>
       <div class="header-actions">
-        <a class="header-cv" href="Arshia-Elyasi-CV.pdf" download title="دانلود کل این صفحه با همین شکل و جزئیات، همراه با لینک آنلاین رزومه"><svg class="ico" aria-hidden="true"><use href="#i-download"/></svg><span>دانلود کل صفحه</span><b dir="ltr">PDF</b></a>
-        <a class="header-cta" href="#contact">شروع همکاری</a>
+        <a class="header-pdf" href="Arshia-Elyasi-CV.pdf" download title="دانلود نسخه‌ی PDF رزومه"><svg class="ico" aria-hidden="true"><use href="#i-download"/></svg><span>رزومه</span><b dir="ltr">PDF</b></a>
+        <a class="btn btn-coral btn-sm" href="#contact" data-magnetic><span>شروع همکاری</span></a>
         <button class="menu-btn" id="menu-btn" type="button" aria-expanded="false" aria-controls="mobile-menu" aria-label="باز کردن فهرست"><span></span><span></span></button>
       </div>
     </div>
   </header>
 
-  <div class="mobile-menu" id="mobile-menu" hidden>
+  <div class="mobile-menu" id="mobile-menu" role="dialog" aria-modal="true" aria-label="فهرست موبایل" hidden>
+    <div class="mobile-menu-head">
+      <span class="mono" dir="ltr">AE — INDEX</span>
+      <button class="menu-close" id="menu-close" type="button" aria-label="بستن فهرست"><svg class="ico" aria-hidden="true"><use href="#i-close"/></svg></button>
+    </div>
     <nav class="mobile-nav" aria-label="ناوبری موبایل">
-      <a href="#work"><span class="mono" dir="ltr">01</span><span>کارهای منتخب</span></a>
-      <a href="#services"><span class="mono" dir="ltr">02</span><span>خدمات</span></a>
-      <a href="#process"><span class="mono" dir="ltr">03</span><span>روش کار</span></a>
-      <a href="#about"><span class="mono" dir="ltr">04</span><span>درباره من</span></a>
-      <a href="#archive"><span class="mono" dir="ltr">05</span><span>آرشیو پروژه‌ها</span></a>
-      <a href="#contact"><span class="mono" dir="ltr">06</span><span>تماس</span></a>
+      <a href="#work"><span class="mono" dir="ltr">01</span><span>نمونه‌کارهای منتخب</span></a>
+      <a href="#proof"><span class="mono" dir="ltr">02</span><span>عددهای قابل بررسی</span></a>
+      <a href="#services"><span class="mono" dir="ltr">03</span><span>خدمات</span></a>
+      <a href="#process"><span class="mono" dir="ltr">04</span><span>روش کار</span></a>
+      <a href="#about"><span class="mono" dir="ltr">05</span><span>درباره من</span></a>
+      <a href="#archive"><span class="mono" dir="ltr">06</span><span>آرشیو پروژه‌ها</span></a>
+      <a href="#faq"><span class="mono" dir="ltr">07</span><span>سؤال‌های رایج</span></a>
+      <a href="#contact"><span class="mono" dir="ltr">08</span><span>تماس</span></a>
     </nav>
     <div class="mobile-menu-foot">
-      <a class="btn btn-primary" href="Arshia-Elyasi-CV.pdf" download><svg class="ico" aria-hidden="true"><use href="#i-download"/></svg><span>دانلود کل صفحه (PDF کامل)</span></a>
-      <p class="mobile-pdf-note">همه‌ی بخش‌های همین صفحه، با همین شکل + لینک آنلاین رزومه داخل فایل.</p>
+      <a class="btn btn-coral btn-block" href="#contact"><span>شروع یک گفت‌وگو</span><svg class="ico" aria-hidden="true"><use href="#i-chevron-left"/></svg></a>
       <div class="mobile-contact">
         <a href="mailto:arshiaelyasi2@gmail.com" dir="ltr">arshiaelyasi2@gmail.com</a>
         <a href="tel:+989144657422" dir="ltr">+98 914 465 7422</a>
@@ -96,85 +132,80 @@
 
   <main id="main">
     <section class="hero" id="top" aria-labelledby="hero-title">
-      <div class="hero-bg" aria-hidden="true">
+      <div class="hero-webgl" aria-hidden="true">
+        <canvas id="hero-canvas"></canvas>
+        <div class="hero-glow"></div>
         <div class="hero-grid"></div>
-        <div class="hero-plate"></div>
-        <div class="hero-ring"></div>
-        <span class="hero-side" dir="ltr">PORTFOLIO — 2026 / URMIA, IRAN</span>
+      </div>
+      <div class="hero-orbit-cards" role="group" aria-label="پروژه‌های منتخب روی مدار؛ برای بزرگ‌نمایی انتخاب کنید">
+        <p class="orbit-hint" aria-hidden="true"><i class="orbit-hint-dot"></i><span>پروژه‌های روی مدار</span><em>بزن و بزرگ ببین</em></p>
+        <button class="orbit-card oc-1" type="button" data-project="0" aria-haspopup="dialog" aria-label="بزرگ‌نمایی پروژه‌ی شارکوت">
+          <span class="oc-bar" aria-hidden="true"><i></i><i></i><i></i></span>
+          <span class="oc-thumb"><img src="assets/work-charcot.jpg" alt="" width="1280" height="1120" decoding="async"></span>
+          <span class="oc-zoom" aria-hidden="true"><svg class="ico" viewBox="0 0 24 24"><use href="#i-zoom"/></svg></span>
+          <span class="oc-cap"><b>شارکوت</b><span dir="ltr">NODE · SQLITE</span></span>
+        </button>
+        <button class="orbit-card oc-2" type="button" data-project="1" aria-haspopup="dialog" aria-label="بزرگ‌نمایی پروژه‌ی نوبت‌دهی مطب">
+          <span class="oc-bar" aria-hidden="true"><i></i><i></i><i></i></span>
+          <span class="oc-thumb"><img src="assets/work-clinic.jpg" alt="" width="1280" height="1120" decoding="async"></span>
+          <span class="oc-zoom" aria-hidden="true"><svg class="ico" viewBox="0 0 24 24"><use href="#i-zoom"/></svg></span>
+          <span class="oc-cap"><b><span class="oc-long">نوبت‌دهی مطب</span><span class="oc-short">نوبت‌دهی</span></b><span dir="ltr">THREE.JS · PWA</span></span>
+        </button>
+        <button class="orbit-card oc-3" type="button" data-project="2" aria-haspopup="dialog" aria-label="بزرگ‌نمایی پروژه‌ی عامل چهاردر‌ردیف">
+          <span class="oc-bar" aria-hidden="true"><i></i><i></i><i></i></span>
+          <span class="oc-thumb"><img src="assets/work-connect.png" alt="" width="1012" height="624" decoding="async"></span>
+          <span class="oc-zoom" aria-hidden="true"><svg class="ico" viewBox="0 0 24 24"><use href="#i-zoom"/></svg></span>
+          <span class="oc-cap"><b><span class="oc-long">عامل چهاردر‌ردیف</span><span class="oc-short">چهاردر‌ردیف</span></b><span dir="ltr">MINIMAX · MCTS</span></span>
+        </button>
+        <button class="orbit-card oc-4" type="button" data-project="3" aria-haspopup="dialog" aria-label="بزرگ‌نمایی پروژه‌ی معدل پزشکی">
+          <span class="oc-bar" aria-hidden="true"><i></i><i></i><i></i></span>
+          <span class="oc-thumb"><img src="assets/work-medical.jpg" alt="" width="1440" height="1000" decoding="async"></span>
+          <span class="oc-zoom" aria-hidden="true"><svg class="ico" viewBox="0 0 24 24"><use href="#i-zoom"/></svg></span>
+          <span class="oc-cap"><b>معدل پزشکی</b><span dir="ltr">OFFLINE · PWA</span></span>
+        </button>
       </div>
       <div class="wrap hero-inner">
         <div class="hero-copy">
-          <p class="hero-eyebrow"><span class="pulse-dot" aria-hidden="true"></span>پذیرش پروژه‌ی جدید<span class="eyebrow-sep" aria-hidden="true"></span><span>ارومیه · دورکاری</span></p>
-          <p class="hero-overline" dir="ltr">ARSHIA ELYASI — PYTHON &amp; AI DEVELOPER</p>
+          <p class="hero-eyebrow hero-anim"><span class="pulse" aria-hidden="true"></span>پذیرای پروژه‌ی جدید<span class="sep" aria-hidden="true"></span>ارومیه · دورکاری</p>
+          <p class="hero-overline hero-anim" dir="ltr"><span>CODE ANATOMY</span><i></i><span>PORTFOLIO / 2026</span><i></i><span>ARSHIA ELYASI</span></p>
           <h1 id="hero-title">
-            <span class="h1-line">ایده‌ات را می‌گیرم،</span>
-            <span class="h1-line"><span class="hl-wrap">محصول<svg class="scribble" viewBox="0 0 240 18" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M4 11C54 3 146 2 236 7M18 16c62-6 128-5 194-4"/></svg></span> <span class="h1-tail">تحویل می‌دهم<span class="h1-dot">.</span></span></span>
+            <span class="h1-line"><span class="h1-in">مسئله را</span></span>
+            <span class="h1-line"><span class="h1-in">تشخیص می‌دهم<span class="h1-comma">،</span></span></span>
+            <span class="h1-line"><span class="h1-in"><span class="hl-word">محصول<svg class="scribble" viewBox="0 0 220 16" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M4 10C58 3 142 2 216 7M14 14c64-5 130-4 194-3"/></svg></span> را می‌سازم<span class="h1-dot">.</span></span></span>
           </h1>
-          <p class="hero-lead">من <strong>ارشیا الیاسی</strong>‌ام؛ دانشجوی پزشکی و توسعه‌دهنده‌ی پایتون و هوش مصنوعی. مسئله‌های واقعی را به محصولی تبدیل می‌کنم که کار می‌کند، تست دارد و می‌شود رویش حساب کرد.</p>
-          <div class="hero-actions">
-            <a class="btn btn-primary" href="#work"><span>دیدن نمونه‌کارها</span><svg class="ico" aria-hidden="true"><use href="#i-arrow-down"/></svg></a>
-            <a class="btn btn-ghost" href="Arshia-Elyasi-CV.pdf" download title="دانلود کل این صفحه با همین شکل و جزئیات، همراه با لینک آنلاین رزومه"><svg class="ico" aria-hidden="true"><use href="#i-download"/></svg><span>دانلود نسخه‌ی کامل</span><b class="btn-meta" dir="ltr">PDF</b></a>
+          <p class="hero-lead hero-anim">من <strong>ارشیا الیاسی</strong>‌ام؛ دانشجوی پزشکی و توسعه‌دهنده‌ی پایتون و هوش مصنوعی. مثل یک تشخیص خوب، اول مسئله را دقیق می‌فهمم و بعد محصولی می‌سازم که کار می‌کند، تست دارد و می‌شود رویش حساب کرد.</p>
+          <div class="hero-actions hero-anim">
+            <a class="btn btn-coral btn-lg" href="#work" data-magnetic><span>دیدن نمونه‌کارها</span><svg class="ico" aria-hidden="true"><use href="#i-arrow-down"/></svg></a>
+            <a class="btn btn-ghost btn-lg" href="Arshia-Elyasi-CV.pdf" download title="دانلود نسخه‌ی PDF رزومه"><svg class="ico" aria-hidden="true"><use href="#i-download"/></svg><span>دانلود رزومه</span><b class="btn-meta" dir="ltr">PDF</b></a>
           </div>
-          <p class="hero-pdf-note"><span class="pdf-note-tag" dir="ltr">PDF</span><span>همین صفحه با همه‌ی جزئیات و همین شکل؛ لینک آنلاین رزومه هم داخل فایل است.</span></p>
-          <div class="hero-proof" aria-label="چند عدد از کارنامه‌ی کاری">
-            <div class="proof-item"><strong data-count="29">۲۹</strong><span>مخزن عمومی در گیت‌هاب</span></div>
-            <div class="proof-item"><strong data-count="500">۵۰۰<span class="plus">+</span></strong><span>تست خودکار در پروژه‌ها</span></div>
-            <div class="proof-item"><strong data-count="93.6" data-decimals="1">۹۳٫۶<span class="pct">٪</span></strong><span>نرخ برد عامل بازی</span></div>
-          </div>
-        </div>
-        <div class="hero-stage" aria-hidden="true">
-          <div class="hero-deck" id="hero-deck">
-            <div class="hcard hcard-back">
-              <div class="hcard-bar"><span class="dots"><i></i><i></i><i></i></span><span class="hcard-url" dir="ltr">CONNECT FOUR / AI LAB</span></div>
-              <img src="assets/work-connect.png" alt="" width="1012" height="624" decoding="async">
-              <div class="hcard-cap"><span>عامل هوشمند چهاردر‌ردیف</span><b dir="ltr">MINIMAX · MCTS · Q</b></div>
-            </div>
-            <div class="hcard hcard-mid">
-              <div class="hcard-bar"><span class="dots"><i></i><i></i><i></i></span><span class="hcard-url" dir="ltr">clinic-booking</span><span class="hcard-live" dir="ltr">LIVE</span></div>
-              <img src="assets/work-clinic.jpg" alt="" width="1280" height="1120" decoding="async">
-              <div class="hcard-cap"><span>سامانه‌ی نوبت‌دهی مطب</span><b dir="ltr">NODE.JS · THREE.JS · PWA</b></div>
-            </div>
-            <div class="hcard hcard-front">
-              <div class="hcard-bar"><span class="dots"><i></i><i></i><i></i></span><span class="hcard-url" dir="ltr">arshiaeliasy.github.io/charcot</span><span class="hcard-live" dir="ltr">LIVE</span></div>
-              <img src="assets/work-charcot.jpg" alt="" width="1280" height="1120" decoding="async">
-              <div class="hcard-cap"><span>شارکوت — مرجع آموزش پزشکی</span><b dir="ltr">9 SECTIONS · 50+ COURSES</b></div>
-            </div>
-            <div class="hchip hchip-1"><span class="hchip-k" dir="ltr">WIN RATE</span><strong>۹۳٫۶٪</strong><small>نرخ برد عامل بازی</small></div>
-            <div class="hchip hchip-2"><span class="hchip-k" dir="ltr">TESTS</span><strong>۵۰۰+</strong><small>تست خودکار</small></div>
-            <div class="hstamp">
-              <svg viewBox="0 0 120 120">
-                <defs><path id="stamp-circle" d="M60,60 m-45,0 a45,45 0 1,1 90,0 a45,45 0 1,1 -90,0"/></defs>
-                <text><textPath href="#stamp-circle" startOffset="0%">OPEN TO WORK • PYTHON • AI • WEB • </textPath></text>
-              </svg>
-              <span class="hstamp-mid">AE<i></i></span>
-            </div>
-            <figure class="hphoto">
-              <span class="hphoto-tape" aria-hidden="true"></span>
-              <img src="assets/portrait.jpg" alt="پرتره‌ی ارشیا الیاسی" width="600" height="750" decoding="async">
-              <figcaption><b>ارشیا الیاسی</b><span dir="ltr">AE / 2026</span></figcaption>
-            </figure>
+          <div class="hero-proof hero-anim" aria-label="چند عدد از کارنامه‌ی کاری">
+            <div class="proof-item"><strong data-count="29">۲۹</strong><span>مخزن عمومی گیت‌هاب</span></div>
+            <div class="proof-item"><strong data-count="500">۵۰۰<i>+</i></strong><span>تست خودکار</span></div>
+            <div class="proof-item"><strong data-count="93.6" data-decimals="1">۹۳٫۶<i>٪</i></strong><span>نرخ برد عامل بازی</span></div>
           </div>
         </div>
       </div>
+      <div class="hero-side" aria-hidden="true"><span dir="ltr">MED STUDENT × DEVELOPER — URMIA, IRAN</span></div>
       <div class="wrap hero-foot">
-        <a class="scroll-cue" href="#work"><span class="scroll-line" aria-hidden="true"></span><span>اسکرول کن؛ کارها را ببین</span><svg class="ico" aria-hidden="true"><use href="#i-arrow-down"/></svg></a>
-        <span class="hero-foot-note" dir="ltr">SELECTED WORK — 01 / 06</span>
+        <a class="scroll-cue" href="#work"><span class="scroll-line" aria-hidden="true"><i></i></span><span>اسکرول کن؛ کارها را ببین</span><svg class="ico" aria-hidden="true"><use href="#i-arrow-down"/></svg></a>
+        <span class="hero-foot-note" dir="ltr">06 SELECTED PROJECTS / 29 PUBLIC REPOS</span>
       </div>
     </section>
-    <div class="ticker" aria-hidden="true">
-      <div class="ticker-track">
-        <div class="ticker-group">
-          <span>پایتون</span><i></i><span>بات تلگرام</span><i></i><span>بک‌اند و API</span><i></i><span>هوش مصنوعی کاربردی</span><i></i><span>وب‌اپ آفلاین</span><i></i><span>فارسی و راست‌به‌چپ</span><i></i><span>خودکارسازی</span><i></i><span>Node.js</span><i></i>
+
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee-track">
+        <div class="marquee-group">
+          <span>پایتون</span><i></i><span>بات تلگرام</span><i></i><span>بک‌اند و API</span><i></i><span>هوش مصنوعی کاربردی</span><i></i><span>وب‌اپ آفلاین</span><i></i><span>فارسی و راست‌به‌چپ</span><i></i><span>خودکارسازی</span><i></i><span>Node.js</span><i></i><span>سه‌بعدی وب</span><i></i>
         </div>
-        <div class="ticker-group">
-          <span>پایتون</span><i></i><span>بات تلگرام</span><i></i><span>بک‌اند و API</span><i></i><span>هوش مصنوعی کاربردی</span><i></i><span>وب‌اپ آفلاین</span><i></i><span>فارسی و راست‌به‌چپ</span><i></i><span>خودکارسازی</span><i></i><span>Node.js</span><i></i>
+        <div class="marquee-group">
+          <span>پایتون</span><i></i><span>بات تلگرام</span><i></i><span>بک‌اند و API</span><i></i><span>هوش مصنوعی کاربردی</span><i></i><span>وب‌اپ آفلاین</span><i></i><span>فارسی و راست‌به‌چپ</span><i></i><span>خودکارسازی</span><i></i><span>Node.js</span><i></i><span>سه‌بعدی وب</span><i></i>
         </div>
       </div>
     </div>
 
     <section class="work section" id="work" aria-labelledby="work-title">
       <div class="wrap">
-        <header class="sec-head reveal">
+        <header class="sec-head" data-reveal>
           <p class="kicker"><span class="kicker-num" dir="ltr">01</span><span>نمونه‌کارهای منتخب</span><span class="kicker-line" aria-hidden="true"></span><span class="kicker-en" dir="ltr">SELECTED WORK</span></p>
           <div class="sec-head-grid">
             <h2 id="work-title">کارهایی که <span class="hl">واقعاً</span> کار می‌کنند<span class="dot">.</span></h2>
@@ -182,158 +213,165 @@
           </div>
         </header>
       </div>
-      <div class="deck reveal" data-deck>
-        <div class="deck-viewport" id="deck-viewport" tabindex="0" role="region" aria-roledescription="carousel" aria-label="نمونه‌کارهای منتخب">
+      <div class="deck" data-deck>
+        <div class="deck-viewport wrap" id="deck-viewport" tabindex="0" role="region" aria-roledescription="carousel" aria-label="نمونه‌کارهای منتخب؛ برای ورق زدن بکشید یا از کلیدهای جهت‌دار استفاده کنید">
           <div class="deck-stage" id="deck-stage">
-            <article class="project-card is-active" data-card="0" data-title="شارکوت" aria-labelledby="pc-title-0">
-              <div class="pc-info">
-                <div class="pc-top"><span class="pc-num" dir="ltr">01 / 06</span><span class="pc-cat">آموزش پزشکی</span></div>
-                <h3 class="pc-title" id="pc-title-0">شارکوت</h3>
-                <p class="pc-en" dir="ltr">Charcot — Medical Learning Platform</p>
-                <p class="pc-desc">پلتفرم فارسی یادگیری پزشکی از علوم پایه تا کارورزی؛ درسنامه‌ها، کورس‌های استاجری، کیس‌های بالینی و بانک سؤال، با جست‌وجوی سریع، آزمون و مرور.</p>
-                <ul class="pc-points">
+
+            <article class="deck-card" data-deck-card data-title="شارکوت" aria-labelledby="pc-title-0">
+              <div class="dc-info">
+                <div class="dc-top"><span class="dc-num" dir="ltr">01 / 06</span><span class="dc-cat">آموزش پزشکی</span></div>
+                <h3 class="dc-title" id="pc-title-0">شارکوت</h3>
+                <p class="dc-en" dir="ltr">Charcot — Medical Learning Platform</p>
+                <p class="dc-desc">پلتفرم فارسی یادگیری پزشکی از علوم پایه تا کارورزی؛ درسنامه‌ها، کورس‌های استاجری، کیس‌های بالینی و بانک سؤال، با جست‌وجوی سریع، آزمون و مرور.</p>
+                <ul class="dc-points">
                   <li>۹ بخش آموزشی، بیش از ۵۰ درس و کورس و جست‌وجوی فارسی دو‌لایه روی ۱۲۵ بخش ایندکس‌شده</li>
-                  <li>بک‌اند <bdi dir="ltr">Node.js</bdi> با نشست <bdi dir="ltr">HttpOnly</bdi>، محافظت <bdi dir="ltr">CSRF</bdi>؛ ۱۰۶ تست امنیتی و ربات کانال تلگرام</li>
+                  <li>بک‌اند <bdi dir="ltr">Node.js</bdi> با نشست <bdi dir="ltr">HttpOnly</bdi> و محافظت <bdi dir="ltr">CSRF</bdi>؛ ۱۰۶ تست امنیتی و ربات کانال تلگرام</li>
                 </ul>
-                <div class="pc-stats">
+                <div class="dc-stats">
                   <div><b>۹</b><span>بخش آموزشی</span></div>
-                  <div><b>۵۰+</b><span>درس و کورس</span></div>
+                  <div><b>۵۰<i>+</i></b><span>درس و کورس</span></div>
                   <div><b>۱۰۶</b><span>تست امنیتی</span></div>
                 </div>
-                <div class="pc-foot">
-                  <div class="pc-links">
-                    <a class="pc-link pc-link-main" href="https://arshiaeliasy.github.io/charcot/" target="_blank" rel="noopener noreferrer"><span>مشاهده‌ی سایت</span><svg class="ico" aria-hidden="true"><use href="#i-up-right"/></svg></a>
-                    <a class="pc-link pc-link-sub" href="https://github.com/arshiaeliasy/charcot" target="_blank" rel="noopener noreferrer"><svg class="ico" aria-hidden="true"><use href="#i-github"/></svg><span>سورس‌کد</span></a>
+                <div class="dc-foot">
+                  <div class="dc-links">
+                    <a class="btn btn-ink btn-sm" href="https://arshiaeliasy.github.io/charcot/" target="_blank" rel="noopener noreferrer"><span>مشاهده‌ی سایت</span><svg class="ico" aria-hidden="true"><use href="#i-up-right"/></svg></a>
+                    <a class="dc-link-sub" href="https://github.com/arshiaeliasy/charcot" target="_blank" rel="noopener noreferrer"><svg class="ico" aria-hidden="true"><use href="#i-github"/></svg><span>سورس‌کد</span></a>
                   </div>
-                  <span class="pc-stack" dir="ltr">Node.js · SQLite · Supabase</span>
+                  <span class="dc-stack" dir="ltr">Node.js · SQLite · Supabase</span>
                 </div>
               </div>
-              <div class="pc-media">
-                <div class="pc-frame">
-                  <div class="pc-bar"><span class="pc-dots" aria-hidden="true"><i></i><i></i><i></i></span><span class="pc-url" dir="ltr">arshiaeliasy.github.io/charcot</span><span class="pc-live" dir="ltr">LIVE</span></div>
-                  <div class="pc-shot"><img src="assets/work-charcot.jpg" alt="صفحه‌ی اصلی پلتفرم آموزشی شارکوت با هیروی تیره و کاشی‌های رنگی" width="1280" height="1120" loading="lazy" decoding="async"></div>
+              <div class="dc-media">
+                <div class="dc-frame">
+                  <div class="dc-bar"><span class="dc-dots" aria-hidden="true"><i></i><i></i><i></i></span><span class="dc-url" dir="ltr">arshiaeliasy.github.io/charcot</span><span class="dc-live" dir="ltr">LIVE</span></div>
+                  <div class="dc-shot"><img src="assets/work-charcot.jpg" alt="صفحه‌ی اصلی پلتفرم آموزشی شارکوت با هیروی تیره و کاشی‌های رنگی" width="1280" height="1120" loading="lazy" decoding="async"></div>
                 </div>
+                <span class="dc-chip"><b dir="ltr">99</b> تست سرتاسری · <b dir="ltr">106</b> تست امنیتی</span>
               </div>
             </article>
 
-            <article class="project-card" data-card="1" data-title="سامانه‌ی نوبت‌دهی مطب" aria-labelledby="pc-title-1">
-              <div class="pc-info">
-                <div class="pc-top"><span class="pc-num" dir="ltr">02 / 06</span><span class="pc-cat">سلامت دیجیتال</span></div>
-                <h3 class="pc-title" id="pc-title-1">نوبت‌دهی مطب</h3>
-                <p class="pc-en" dir="ltr">Clinic Booking — Dr. Kamran Elyasi</p>
-                <p class="pc-desc">سامانه‌ی نوبت‌دهی آنلاین مطب دکتر کامران الیاسی، متخصص گوش، حلق و بینی در پیرانشهر؛ با طراحی «اطلس»، مدل سه‌بعدی گوش و رزرو ۲۴ساعته.</p>
-                <ul class="pc-points">
+            <article class="deck-card" data-deck-card data-title="نوبت‌دهی مطب" aria-labelledby="pc-title-1">
+              <div class="dc-info">
+                <div class="dc-top"><span class="dc-num" dir="ltr">02 / 06</span><span class="dc-cat">سلامت دیجیتال</span></div>
+                <h3 class="dc-title" id="pc-title-1">نوبت‌دهی مطب</h3>
+                <p class="dc-en" dir="ltr">Clinic Booking — Dr. Kamran Elyasi</p>
+                <p class="dc-desc">سامانه‌ی نوبت‌دهی آنلاین مطب دکتر کامران الیاسی، متخصص گوش، حلق و بینی در پیرانشهر؛ با طراحی «اطلس»، مدل سه‌بعدی گوش و رزرو ۲۴ساعته.</p>
+                <ul class="dc-points">
                   <li>مدل سه‌بعدی آناتومی گوش با <bdi dir="ltr">three.js</bdi> در سه لایه و طراحی اطلس با پالت کرم، یشم و مرجانی</li>
                   <li>رزرو اتمیک بدون تداخل، حساب بیمار با رمز یک‌بارمصرف، یادآور پیامکی، نظرات بیماران و <bdi dir="ltr">PWA</bdi></li>
                 </ul>
-                <div class="pc-stats">
+                <div class="dc-stats">
                   <div><b>۰</b><span>تداخل نوبت</span></div>
                   <div><b>۲۴/۷</b><span>رزرو آنلاین</span></div>
                   <div><b>سه‌بعدی</b><span>مدل گوش</span></div>
                 </div>
-                <div class="pc-foot">
-                  <div class="pc-links">
-                    <a class="pc-link pc-link-main" href="https://arshiaeliasy.github.io/clinic-booking/" target="_blank" rel="noopener noreferrer"><span>مشاهده‌ی دمو</span><svg class="ico" aria-hidden="true"><use href="#i-up-right"/></svg></a>
-                    <a class="pc-link pc-link-sub" href="https://github.com/arshiaeliasy/clinic-booking" target="_blank" rel="noopener noreferrer"><svg class="ico" aria-hidden="true"><use href="#i-github"/></svg><span>سورس‌کد</span></a>
+                <div class="dc-foot">
+                  <div class="dc-links">
+                    <a class="btn btn-ink btn-sm" href="https://arshiaeliasy.github.io/clinic-booking/" target="_blank" rel="noopener noreferrer"><span>مشاهده‌ی دمو</span><svg class="ico" aria-hidden="true"><use href="#i-up-right"/></svg></a>
+                    <a class="dc-link-sub" href="https://github.com/arshiaeliasy/clinic-booking" target="_blank" rel="noopener noreferrer"><svg class="ico" aria-hidden="true"><use href="#i-github"/></svg><span>سورس‌کد</span></a>
                   </div>
-                  <span class="pc-stack" dir="ltr">Node.js · SQLite · three.js · PWA</span>
+                  <span class="dc-stack" dir="ltr">Node.js · SQLite · three.js · PWA</span>
                 </div>
               </div>
-              <div class="pc-media">
-                <div class="pc-frame">
-                  <div class="pc-bar"><span class="pc-dots" aria-hidden="true"><i></i><i></i><i></i></span><span class="pc-url" dir="ltr">arshiaeliasy.github.io/clinic-booking</span><span class="pc-live" dir="ltr">LIVE</span></div>
-                  <div class="pc-shot"><img src="assets/work-clinic.jpg" alt="صفحه‌ی اصلی سامانه‌ی نوبت‌دهی مطب دکتر کامران الیاسی با طراحی اطلس و مدل سه‌بعدی گوش" width="1280" height="1120" loading="lazy" decoding="async"></div>
+              <div class="dc-media">
+                <div class="dc-frame">
+                  <div class="dc-bar"><span class="dc-dots" aria-hidden="true"><i></i><i></i><i></i></span><span class="dc-url" dir="ltr">arshiaeliasy.github.io/clinic-booking</span><span class="dc-live" dir="ltr">LIVE</span></div>
+                  <div class="dc-shot"><img src="assets/work-clinic.jpg" alt="صفحه‌ی اصلی سامانه‌ی نوبت‌دهی مطب دکتر کامران الیاسی با طراحی اطلس و مدل سه‌بعدی گوش" width="1280" height="1120" loading="lazy" decoding="async"></div>
                 </div>
+                <span class="dc-chip"><b dir="ltr">three.js</b> · مدل آناتومی گوش در سه لایه</span>
               </div>
             </article>
-            <article class="project-card" data-card="2" data-title="عامل هوشمند چهاردر‌ردیف" aria-labelledby="pc-title-2">
-              <div class="pc-info">
-                <div class="pc-top"><span class="pc-num" dir="ltr">03 / 06</span><span class="pc-cat">الگوریتم و یادگیری تقویتی</span></div>
-                <h3 class="pc-title" id="pc-title-2">عامل چهاردر‌ردیف</h3>
-                <p class="pc-en" dir="ltr">Connect Four — AI Agents</p>
-                <p class="pc-desc">چهار عامل بازی پشت یک رابط مشترک؛ از جست‌وجوی درختی و مونت‌کارلو تا یادگیری تقویتی، برای فهمیدن اینکه ماشین چطور تصمیم می‌گیرد.</p>
-                <ul class="pc-points">
+
+            <article class="deck-card" data-deck-card data-title="عامل چهاردر‌ردیف" aria-labelledby="pc-title-2">
+              <div class="dc-info">
+                <div class="dc-top"><span class="dc-num" dir="ltr">03 / 06</span><span class="dc-cat">الگوریتم و یادگیری تقویتی</span></div>
+                <h3 class="dc-title" id="pc-title-2">عامل چهاردر‌ردیف</h3>
+                <p class="dc-en" dir="ltr">Connect Four — AI Agents</p>
+                <p class="dc-desc">چهار عامل بازی پشت یک رابط مشترک؛ از جست‌وجوی درختی و مونت‌کارلو تا یادگیری تقویتی، برای فهمیدن اینکه ماشین چطور تصمیم می‌گیرد.</p>
+                <ul class="dc-points">
                   <li><bdi dir="ltr">Minimax</bdi> با هرس آلفا–بتا، <bdi dir="ltr">MCTS</bdi> و <bdi dir="ltr">Q-learning</bdi></li>
                   <li>بهبود نرخ برد از ۶۳٫۵٪ به ۹۳٫۶٪ در ۵۰۰ بازی ارزیابی</li>
                 </ul>
-                <div class="pc-stats">
+                <div class="dc-stats">
                   <div><b>۹۳٫۶٪</b><span>نرخ برد</span></div>
                   <div><b>۵۰۰</b><span>بازی ارزیابی</span></div>
                   <div><b>۴</b><span>عامل هوشمند</span></div>
                 </div>
-                <div class="pc-foot">
-                  <div class="pc-links">
-                    <a class="pc-link pc-link-main" href="#contact"><span>پروژه‌ی مشابه می‌خواهید؟</span><svg class="ico" aria-hidden="true"><use href="#i-chevron-left"/></svg></a>
-                    <a class="pc-link pc-link-sub" href="https://github.com/arshiaeliasy" target="_blank" rel="noopener noreferrer"><svg class="ico" aria-hidden="true"><use href="#i-github"/></svg><span>سایر پروژه‌ها</span></a>
+                <div class="dc-foot">
+                  <div class="dc-links">
+                    <a class="btn btn-ink btn-sm" href="#contact"><span>پروژه‌ی مشابه می‌خواهید؟</span><svg class="ico" aria-hidden="true"><use href="#i-chevron-left"/></svg></a>
+                    <a class="dc-link-sub" href="https://github.com/arshiaeliasy" target="_blank" rel="noopener noreferrer"><svg class="ico" aria-hidden="true"><use href="#i-github"/></svg><span>سایر پروژه‌ها</span></a>
                   </div>
-                  <span class="pc-stack" dir="ltr">Python · NumPy · Pygame</span>
+                  <span class="dc-stack" dir="ltr">Python · NumPy · Pygame</span>
                 </div>
               </div>
-              <div class="pc-media">
-                <div class="pc-frame">
-                  <div class="pc-bar"><span class="pc-dots" aria-hidden="true"><i></i><i></i><i></i></span><span class="pc-url" dir="ltr">CONNECT FOUR / AI LAB</span><span class="pc-live pc-live-alt" dir="ltr">PYGAME</span></div>
-                  <div class="pc-shot is-contain"><img src="assets/work-connect.png" alt="بازی چهاردر‌ردیف با دیسک‌های زرد و قرمز و پنل اطلاعات عامل‌ها" width="1012" height="624" loading="lazy" decoding="async"></div>
+              <div class="dc-media">
+                <div class="dc-frame">
+                  <div class="dc-bar"><span class="dc-dots" aria-hidden="true"><i></i><i></i><i></i></span><span class="dc-url" dir="ltr">CONNECT FOUR / AI LAB</span><span class="dc-live dc-live-alt" dir="ltr">PYGAME</span></div>
+                  <div class="dc-shot"><img src="assets/work-connect.png" alt="بازی چهاردر‌ردیف با دیسک‌های زرد و قرمز و پنل اطلاعات عامل‌ها" width="1012" height="624" loading="lazy" decoding="async"></div>
                 </div>
+                <span class="dc-chip">نرخ برد از <b dir="ltr">63.5%</b> به <b dir="ltr">93.6%</b></span>
               </div>
             </article>
 
-            <article class="project-card" data-card="3" data-title="محاسبه‌گر معدل پزشکی" aria-labelledby="pc-title-3">
-              <div class="pc-info">
-                <div class="pc-top"><span class="pc-num" dir="ltr">04 / 06</span><span class="pc-cat">ابزار وب آفلاین</span></div>
-                <h3 class="pc-title" id="pc-title-3">معدل پزشکی</h3>
-                <p class="pc-en" dir="ltr">Medical GPA — Offline PWA</p>
-                <p class="pc-desc">وب‌اپ کاملاً آفلاین برای محاسبه‌ی معدل وزنی، تفکیک مرحله‌ای و برنامه‌ریزی برای معدل هدف؛ بدون سرور و بدون وابستگی، با خروجی <bdi dir="ltr">JSON</bdi> و <bdi dir="ltr">CSV</bdi>.</p>
-                <ul class="pc-points">
+            <article class="deck-card" data-deck-card data-title="محاسبه‌گر معدل پزشکی" aria-labelledby="pc-title-3">
+              <div class="dc-info">
+                <div class="dc-top"><span class="dc-num" dir="ltr">04 / 06</span><span class="dc-cat">ابزار وب آفلاین</span></div>
+                <h3 class="dc-title" id="pc-title-3">معدل پزشکی</h3>
+                <p class="dc-en" dir="ltr">Medical GPA — Offline PWA</p>
+                <p class="dc-desc">وب‌اپ کاملاً آفلاین برای محاسبه‌ی معدل وزنی، تفکیک مرحله‌ای و برنامه‌ریزی برای معدل هدف؛ بدون سرور و بدون وابستگی، با خروجی <bdi dir="ltr">JSON</bdi> و <bdi dir="ltr">CSV</bdi>.</p>
+                <ul class="dc-points">
                   <li>ذخیره‌ی محلی داده‌ها؛ هیچ چیزی به سرور فرستاده نمی‌شود</li>
                   <li>پشتیبانی از ارقام فارسی و عربی، چاپ کارنامه و محاسبه‌ی معدل هدف</li>
                 </ul>
-                <div class="pc-stats">
+                <div class="dc-stats">
                   <div><b>۱۰۰٪</b><span>آفلاین</span></div>
                   <div><b>۰</b><span>سرور</span></div>
                   <div><b>JSON / CSV</b><span>خروجی</span></div>
                 </div>
-                <div class="pc-foot">
-                  <div class="pc-links">
-                    <a class="pc-link pc-link-main" href="https://arshiaeliasy.github.io/medical-gpa-urmia/" target="_blank" rel="noopener noreferrer"><span>امتحانش کن</span><svg class="ico" aria-hidden="true"><use href="#i-up-right"/></svg></a>
-                    <a class="pc-link pc-link-sub" href="https://github.com/arshiaeliasy/medical-gpa-urmia" target="_blank" rel="noopener noreferrer"><svg class="ico" aria-hidden="true"><use href="#i-github"/></svg><span>سورس‌کد</span></a>
+                <div class="dc-foot">
+                  <div class="dc-links">
+                    <a class="btn btn-ink btn-sm" href="https://arshiaeliasy.github.io/medical-gpa-urmia/" target="_blank" rel="noopener noreferrer"><span>امتحانش کن</span><svg class="ico" aria-hidden="true"><use href="#i-up-right"/></svg></a>
+                    <a class="dc-link-sub" href="https://github.com/arshiaeliasy/medical-gpa-urmia" target="_blank" rel="noopener noreferrer"><svg class="ico" aria-hidden="true"><use href="#i-github"/></svg><span>سورس‌کد</span></a>
                   </div>
-                  <span class="pc-stack" dir="ltr">JavaScript · PWA · localStorage</span>
+                  <span class="dc-stack" dir="ltr">JavaScript · PWA · localStorage</span>
                 </div>
               </div>
-              <div class="pc-media">
-                <div class="pc-frame">
-                  <div class="pc-bar"><span class="pc-dots" aria-hidden="true"><i></i><i></i><i></i></span><span class="pc-url" dir="ltr">arshiaeliasy.github.io/medical-gpa-urmia</span><span class="pc-live" dir="ltr">LIVE</span></div>
-                  <div class="pc-shot"><img src="assets/work-medical.jpg" alt="رابط محاسبه‌گر معدل پزشکی با کارت‌های معدل کل و نمودار توزیع نمرات" width="1440" height="1000" loading="lazy" decoding="async"></div>
+              <div class="dc-media">
+                <div class="dc-frame">
+                  <div class="dc-bar"><span class="dc-dots" aria-hidden="true"><i></i><i></i><i></i></span><span class="dc-url" dir="ltr">arshiaeliasy.github.io/medical-gpa-urmia</span><span class="dc-live" dir="ltr">LIVE</span></div>
+                  <div class="dc-shot"><img src="assets/work-medical.jpg" alt="رابط محاسبه‌گر معدل پزشکی با کارت‌های معدل کل و نمودار توزیع نمرات" width="1440" height="1000" loading="lazy" decoding="async"></div>
                 </div>
+                <span class="dc-chip">بدون سرور · داده‌ها فقط روی دستگاه تو</span>
               </div>
             </article>
-            <article class="project-card" data-card="4" data-title="بات‌های تلگرام" aria-labelledby="pc-title-4">
-              <div class="pc-info">
-                <div class="pc-top"><span class="pc-num" dir="ltr">05 / 06</span><span class="pc-cat">خودکارسازی و بات</span></div>
-                <h3 class="pc-title" id="pc-title-4">بات‌های تلگرام</h3>
-                <p class="pc-en" dir="ltr">Telegram Bots — Automation Suite</p>
-                <p class="pc-desc">مجموعه‌ای از بات‌های واقعی تلگرام: دانلود رسانه با انتخاب کیفیت، مینی‌روب دوئلی، حکم چهارنفره، آزمون چندنفره و هشدار سیگنال؛ هر کدام با منطق مستقل و تست‌شده.</p>
-                <ul class="pc-points">
+
+            <article class="deck-card" data-deck-card data-title="بات‌های تلگرام" aria-labelledby="pc-title-4">
+              <div class="dc-info">
+                <div class="dc-top"><span class="dc-num" dir="ltr">05 / 06</span><span class="dc-cat">خودکارسازی و بات</span></div>
+                <h3 class="dc-title" id="pc-title-4">بات‌های تلگرام</h3>
+                <p class="dc-en" dir="ltr">Telegram Bots — Automation Suite</p>
+                <p class="dc-desc">مجموعه‌ای از بات‌های واقعی تلگرام: دانلود رسانه با انتخاب کیفیت، مینی‌روب دوئلی، حکم چهارنفره، آزمون چندنفره و هشدار سیگنال؛ هر کدام با منطق مستقل و تست‌شده.</p>
+                <ul class="dc-points">
                   <li>دانلودر <bdi dir="ltr">yt-dlp</bdi> با سهمیه، محدودیت نرخ و کنترل هم‌زمانی</li>
                   <li>۲۴۸ تست مینی‌روب و ۳۳۹ تست ربات سیگنال، مستقل از تلگرام</li>
                 </ul>
-                <div class="pc-stats">
+                <div class="dc-stats">
                   <div><b>۲۴۸</b><span>تست مینی‌روب</span></div>
                   <div><b>۳۳۹</b><span>تست ربات سیگنال</span></div>
                   <div><b>۱۱</b><span>بات تلگرام</span></div>
                 </div>
-                <div class="pc-foot">
-                  <div class="pc-links">
-                    <a class="pc-link pc-link-main" href="https://github.com/arshiaeliasy?tab=repositories" target="_blank" rel="noopener noreferrer"><span>دیدن بات‌ها در گیت‌هاب</span><svg class="ico" aria-hidden="true"><use href="#i-up-right"/></svg></a>
-                    <a class="pc-link pc-link-sub" href="https://github.com/arshiaeliasy/telegram-downloader-bot" target="_blank" rel="noopener noreferrer"><svg class="ico" aria-hidden="true"><use href="#i-github"/></svg><span>دانلودر رسانه</span></a>
+                <div class="dc-foot">
+                  <div class="dc-links">
+                    <a class="btn btn-ink btn-sm" href="https://github.com/arshiaeliasy?tab=repositories" target="_blank" rel="noopener noreferrer"><span>دیدن بات‌ها در گیت‌هاب</span><svg class="ico" aria-hidden="true"><use href="#i-up-right"/></svg></a>
+                    <a class="dc-link-sub" href="https://github.com/arshiaeliasy/telegram-downloader-bot" target="_blank" rel="noopener noreferrer"><svg class="ico" aria-hidden="true"><use href="#i-github"/></svg><span>دانلودر رسانه</span></a>
                   </div>
-                  <span class="pc-stack" dir="ltr">Python · asyncio · yt-dlp · SQLite</span>
+                  <span class="dc-stack" dir="ltr">Python · asyncio · yt-dlp · SQLite</span>
                 </div>
               </div>
-              <div class="pc-media">
-                <div class="pc-frame pc-frame-art">
-                  <div class="pc-bar"><span class="pc-dots" aria-hidden="true"><i></i><i></i><i></i></span><span class="pc-url" dir="ltr">TELEGRAM / BOT SUITE</span><span class="pc-live pc-live-alt" dir="ltr">PYTHON</span></div>
-                  <div class="pc-shot art art-bots">
+              <div class="dc-media">
+                <div class="dc-frame dc-frame-art">
+                  <div class="dc-bar"><span class="dc-dots" aria-hidden="true"><i></i><i></i><i></i></span><span class="dc-url" dir="ltr">TELEGRAM / BOT SUITE</span><span class="dc-live dc-live-alt" dir="ltr">PYTHON</span></div>
+                  <div class="dc-shot art art-bots">
                     <div class="bots-head"><span class="mono-tag" dir="ltr">ACTIVE BOTS</span><span class="art-status"><i></i><bdi dir="ltr">11</bdi> بات مستقل</span></div>
                     <div class="bot-rows">
                       <div class="bot-row"><span class="bot-ico" dir="ltr">DL</span><div class="bot-text"><b>دانلود ویدیو</b><small>یوتیوب و اینستاگرام · انتخاب کیفیت</small></div><span class="bot-state">صف فعال</span></div>
@@ -344,39 +382,41 @@
                     <div class="art-foot"><span class="mono-tag" dir="ltr">YT-DLP · ASYNCIO · SEMAPHORE</span><span class="mono-tag" dir="ltr">GITHUB.COM/ARSHIAELIASY</span></div>
                   </div>
                 </div>
+                <span class="dc-chip"><b dir="ltr">11</b> بات مستقل تلگرام</span>
               </div>
             </article>
-            <article class="project-card" data-card="5" data-title="تشخیص علائم رانندگی" aria-labelledby="pc-title-5">
-              <div class="pc-info">
-                <div class="pc-top"><span class="pc-num" dir="ltr">06 / 06</span><span class="pc-cat">بینایی ماشین</span></div>
-                <h3 class="pc-title" id="pc-title-5">علائم رانندگی</h3>
-                <p class="pc-en" dir="ltr">Traffic Sign Recognition — CNN</p>
-                <p class="pc-desc">مدل تشخیص علائم راهنمایی و رانندگی با شبکه‌ی پیچشی سه‌بلوکی؛ آموزش‌دیده روی ۴۳ کلاس مجموعه‌ی <bdi dir="ltr">GTSRB</bdi> با <bdi dir="ltr">TensorFlow</bdi> و <bdi dir="ltr">Keras</bdi>.</p>
-                <ul class="pc-points">
+
+            <article class="deck-card" data-deck-card data-title="تشخیص علائم رانندگی" aria-labelledby="pc-title-5">
+              <div class="dc-info">
+                <div class="dc-top"><span class="dc-num" dir="ltr">06 / 06</span><span class="dc-cat">بینایی ماشین</span></div>
+                <h3 class="dc-title" id="pc-title-5">علائم رانندگی</h3>
+                <p class="dc-en" dir="ltr">Traffic Sign Recognition — CNN</p>
+                <p class="dc-desc">مدل تشخیص علائم راهنمایی و رانندگی با شبکه‌ی پیچشی سه‌بلوکی؛ آموزش‌دیده روی ۴۳ کلاس مجموعه‌ی <bdi dir="ltr">GTSRB</bdi> با <bdi dir="ltr">TensorFlow</bdi> و <bdi dir="ltr">Keras</bdi>.</p>
+                <ul class="dc-points">
                   <li>۴۳ کلاس علامت با دقت ۹۹٫۲۵٪ روی تقسیم داخلی ۶۰/۴۰</li>
                   <li>پیش‌پردازش تصویر با <bdi dir="ltr">OpenCV</bdi> و گزارش شفاف نتایج</li>
                 </ul>
-                <div class="pc-stats">
+                <div class="dc-stats">
                   <div><b>۴۳</b><span>کلاس علامت</span></div>
                   <div><b>۹۹٫۲۵٪</b><span>دقت داخلی</span></div>
                   <div><b>۳</b><span>بلوک CNN</span></div>
                 </div>
-                <div class="pc-foot">
-                  <div class="pc-links">
-                    <a class="pc-link pc-link-main" href="#contact"><span>پروژه‌ی مشابه می‌خواهید؟</span><svg class="ico" aria-hidden="true"><use href="#i-chevron-left"/></svg></a>
-                    <a class="pc-link pc-link-sub" href="https://github.com/arshiaeliasy" target="_blank" rel="noopener noreferrer"><svg class="ico" aria-hidden="true"><use href="#i-github"/></svg><span>سایر پروژه‌ها</span></a>
+                <div class="dc-foot">
+                  <div class="dc-links">
+                    <a class="btn btn-ink btn-sm" href="#contact"><span>پروژه‌ی مشابه می‌خواهید؟</span><svg class="ico" aria-hidden="true"><use href="#i-chevron-left"/></svg></a>
+                    <a class="dc-link-sub" href="https://github.com/arshiaeliasy" target="_blank" rel="noopener noreferrer"><svg class="ico" aria-hidden="true"><use href="#i-github"/></svg><span>سایر پروژه‌ها</span></a>
                   </div>
-                  <span class="pc-stack" dir="ltr">TensorFlow · Keras · OpenCV</span>
+                  <span class="dc-stack" dir="ltr">TensorFlow · Keras · OpenCV</span>
                 </div>
               </div>
-              <div class="pc-media">
-                <div class="pc-frame pc-frame-art">
-                  <div class="pc-bar"><span class="pc-dots" aria-hidden="true"><i></i><i></i><i></i></span><span class="pc-url" dir="ltr">TRAFFIC SIGN / CNN</span><span class="pc-live pc-live-alt" dir="ltr">TENSORFLOW</span></div>
-                  <div class="pc-shot art art-signs">
+              <div class="dc-media">
+                <div class="dc-frame dc-frame-art">
+                  <div class="dc-bar"><span class="dc-dots" aria-hidden="true"><i></i><i></i><i></i></span><span class="dc-url" dir="ltr">TRAFFIC SIGN / CNN</span><span class="dc-live dc-live-alt" dir="ltr">TENSORFLOW</span></div>
+                  <div class="dc-shot art art-signs">
                     <div class="sign-left" aria-hidden="true">
-                      <svg class="sign sign-tri" viewBox="0 0 100 100"><polygon points="50,9 93,85 7,85" fill="#f2c94c" stroke="#11130f" stroke-width="6" stroke-linejoin="round"/><rect x="46" y="33" width="8" height="27" rx="3" fill="#11130f"/><circle cx="50" cy="70" r="5" fill="#11130f"/></svg>
-                      <svg class="sign sign-limit" viewBox="0 0 100 100"><circle cx="50" cy="50" r="44" fill="#ff5a2a" stroke="#11130f" stroke-width="4"/><circle cx="50" cy="50" r="32" fill="#fbf7ec"/><text x="50" y="60" text-anchor="middle" font-family="DM Mono, monospace" font-weight="500" font-size="30" fill="#11130f">50</text></svg>
-                      <svg class="sign sign-entry" viewBox="0 0 100 100"><circle cx="50" cy="50" r="42" fill="#ff5a2a" stroke="#11130f" stroke-width="4"/><rect x="20" y="43" width="60" height="14" rx="3" fill="#fbf7ec"/></svg>
+                      <svg class="sign sign-tri" viewBox="0 0 100 100"><polygon points="50,9 93,85 7,85" fill="#F4C95D" stroke="#0E1A16" stroke-width="6" stroke-linejoin="round"/><rect x="46" y="33" width="8" height="27" rx="3" fill="#0E1A16"/><circle cx="50" cy="70" r="5" fill="#0E1A16"/></svg>
+                      <svg class="sign sign-limit" viewBox="0 0 100 100"><circle cx="50" cy="50" r="44" fill="#FF5C38" stroke="#0E1A16" stroke-width="4"/><circle cx="50" cy="50" r="32" fill="#FBF7EE"/><text x="50" y="60" text-anchor="middle" font-family="DM Mono, monospace" font-weight="500" font-size="30" fill="#0E1A16">50</text></svg>
+                      <svg class="sign sign-entry" viewBox="0 0 100 100"><circle cx="50" cy="50" r="42" fill="#FF5C38" stroke="#0E1A16" stroke-width="4"/><rect x="20" y="43" width="60" height="14" rx="3" fill="#FBF7EE" transform="rotate(45 50 50)"/></svg>
                     </div>
                     <div class="sign-right">
                       <span class="mono-tag" dir="ltr">GTSRB / 43 CLASSES</span>
@@ -387,20 +427,23 @@
                     </div>
                   </div>
                 </div>
+                <span class="dc-chip">CNN سه‌بلوکی · <b dir="ltr">43</b> کلاس</span>
               </div>
             </article>
+
           </div>
+          <span class="deck-drag-veil" aria-hidden="true"></span>
         </div>
-        <div class="wrap">
+        <div class="wrap deck-bar">
           <div class="deck-controls">
             <button class="deck-arrow" id="deck-prev" type="button" aria-label="پروژه‌ی قبلی"><svg class="ico" aria-hidden="true"><use href="#i-chevron-right"/></svg></button>
             <div class="deck-tabs" id="deck-tabs" role="group" aria-label="انتخاب پروژه">
-              <button class="deck-tab" type="button" data-goto="0" aria-label="نمایش پروژه‌ی شارکوت"><span class="tab-num" dir="ltr">01</span><span class="tab-label">شارکوت</span></button>
-              <button class="deck-tab" type="button" data-goto="1" aria-label="نمایش پروژه‌ی نوبت‌دهی مطب"><span class="tab-num" dir="ltr">02</span><span class="tab-label">نوبت‌دهی</span></button>
-              <button class="deck-tab" type="button" data-goto="2" aria-label="نمایش پروژه‌ی چهاردر‌ردیف"><span class="tab-num" dir="ltr">03</span><span class="tab-label">چهاردر‌ردیف</span></button>
-              <button class="deck-tab" type="button" data-goto="3" aria-label="نمایش پروژه‌ی محاسبه‌گر معدل پزشکی"><span class="tab-num" dir="ltr">04</span><span class="tab-label">معدل پزشکی</span></button>
-              <button class="deck-tab" type="button" data-goto="4" aria-label="نمایش پروژه‌ی بات‌های تلگرام"><span class="tab-num" dir="ltr">05</span><span class="tab-label">بات‌ها</span></button>
-              <button class="deck-tab" type="button" data-goto="5" aria-label="نمایش پروژه‌ی تشخیص علائم رانندگی"><span class="tab-num" dir="ltr">06</span><span class="tab-label">علائم رانندگی</span></button>
+              <button class="deck-tab" type="button" data-goto="0"><span class="tab-num" dir="ltr">01</span><span class="tab-label">شارکوت</span></button>
+              <button class="deck-tab" type="button" data-goto="1"><span class="tab-num" dir="ltr">02</span><span class="tab-label">نوبت‌دهی</span></button>
+              <button class="deck-tab" type="button" data-goto="2"><span class="tab-num" dir="ltr">03</span><span class="tab-label">چهاردر‌ردیف</span></button>
+              <button class="deck-tab" type="button" data-goto="3"><span class="tab-num" dir="ltr">04</span><span class="tab-label">معدل پزشکی</span></button>
+              <button class="deck-tab" type="button" data-goto="4"><span class="tab-num" dir="ltr">05</span><span class="tab-label">بات‌ها</span></button>
+              <button class="deck-tab" type="button" data-goto="5"><span class="tab-num" dir="ltr">06</span><span class="tab-label">علائم رانندگی</span></button>
             </div>
             <button class="deck-arrow" id="deck-next" type="button" aria-label="پروژه‌ی بعدی"><svg class="ico" aria-hidden="true"><use href="#i-chevron-left"/></svg></button>
           </div>
@@ -413,51 +456,114 @@
         </div>
       </div>
     </section>
-    <section class="impact" id="proof" aria-labelledby="impact-title">
+
+    <section class="proof section" id="proof" aria-labelledby="proof-title">
       <div class="wrap">
-        <header class="sec-head sec-head-light reveal">
+        <header class="sec-head sec-head-light" data-reveal>
           <p class="kicker kicker-light"><span class="kicker-num" dir="ltr">02</span><span>نتیجه، نه ادعا</span><span class="kicker-line" aria-hidden="true"></span><span class="kicker-en" dir="ltr">PROOF, NOT PROMISES</span></p>
           <div class="sec-head-grid">
-            <h2 id="impact-title">عددها را می‌شود <span class="hl">بررسی کرد.</span></h2>
-            <p class="sec-lead">به جای تعریف کردن از خودم، چند عدد می‌گذارم که پشت هر کدام‌شان کد، تست و مستندات قابل ردیابی است.</p>
+            <h2 id="proof-title">عددها را می‌شود <span class="hl hl-butter">بررسی کرد.</span></h2>
+            <p class="sec-lead">به جای تعریف کردن از خودم، چند عدد می‌گذارم که پشت هر کدام‌شان کد، تست و مستندات قابل ردیابی است؛ با همان روشی که به دست آمده‌اند.</p>
           </div>
         </header>
-        <div class="impact-grid">
-          <article class="impact-item reveal">
-            <span class="impact-idx" dir="ltr">01</span>
-            <strong class="impact-val" data-count="93.6" data-decimals="1">۹۳٫۶<span>٪</span></strong>
-            <h3>نرخ برد عامل چهاردر‌ردیف</h3>
-            <p>در ۵۰۰ بازی ارزیابی؛ رشد از ۶۳٫۵٪ با عامل یادگیرنده‌ی <bdi dir="ltr">Q-learning</bdi>.</p>
+
+        <div class="proof-grid">
+          <article class="p-card p-win" data-reveal>
+            <header class="p-head"><span class="p-idx" dir="ltr">01</span><span class="p-tag">عامل چهاردر‌ردیف</span><span class="p-mono" dir="ltr">Q-LEARNING / 500 GAMES</span></header>
+            <div class="p-win-body">
+              <div class="p-big">
+                <strong><span data-count="93.6" data-decimals="1">۹۳٫۶</span><i>٪</i></strong>
+                <span>نرخ برد پس از یادگیری تقویتی</span>
+              </div>
+              <div class="p-ring" aria-hidden="true">
+                <svg viewBox="0 0 120 120">
+                  <circle class="ring-bg" cx="60" cy="60" r="50"/>
+                  <circle class="ring-fg ring-coral" cx="60" cy="60" r="50" pathLength="100" style="--p:93.6"/>
+                </svg>
+                <span class="p-ring-label" dir="ltr"><b>93.6</b><i>%</i></span>
+              </div>
+            </div>
+            <div class="p-bars">
+              <div class="p-bar-row">
+                <span class="p-bar-name">پیش از یادگیری تقویتی</span>
+                <div class="p-bar"><i style="--v:63.5"></i></div>
+                <b class="p-bar-val">۶۳٫۵٪</b>
+              </div>
+              <div class="p-bar-row">
+                <span class="p-bar-name">عامل یادگیرنده‌ی <bdi dir="ltr">Q-learning</bdi></span>
+                <div class="p-bar p-bar-coral"><i style="--v:93.6"></i></div>
+                <b class="p-bar-val">۹۳٫۶٪</b>
+              </div>
+            </div>
+            <p class="p-note">دو عامل از چهار عامل پروژه؛ ارزیابی در ۵۰۰ بازی، با کد و گزارش قابل بررسی.</p>
           </article>
-          <article class="impact-item reveal">
-            <span class="impact-idx" dir="ltr">02</span>
-            <strong class="impact-val" data-count="99.25" data-decimals="2">۹۹٫۲۵<span>٪</span></strong>
-            <h3>دقت مدل تشخیص علائم</h3>
-            <p>۴۳ کلاس <bdi dir="ltr">GTSRB</bdi>؛ ارزیابی روی تقسیم داخلی ۶۰/۴۰، نه بنچمارک رسمی.</p>
+
+          <article class="p-card p-acc" data-reveal>
+            <header class="p-head"><span class="p-idx" dir="ltr">02</span><span class="p-tag">تشخیص علائم رانندگی</span></header>
+            <div class="p-big">
+              <strong><span data-count="99.25" data-decimals="2">۹۹٫۲۵</span><i>٪</i></strong>
+              <span>دقت مدل روی ۴۳ کلاس <bdi dir="ltr">GTSRB</bdi></span>
+            </div>
+            <div class="class-grid" id="class-grid" aria-hidden="true"></div>
+            <p class="p-note">ارزیابی روی تقسیم داخلی ۶۰/۴۰ داده‌ها؛ نه یک بنچمارک رسمی. <bdi dir="ltr">CNN</bdi> سه‌بلوکی با <bdi dir="ltr">TensorFlow</bdi> و <bdi dir="ltr">Keras</bdi>.</p>
           </article>
-          <article class="impact-item reveal">
-            <span class="impact-idx" dir="ltr">03</span>
-            <strong class="impact-val" data-count="500">۵۰۰<span>+</span></strong>
-            <h3>تست خودکار در پروژه‌ها</h3>
-            <p>از ۹۹ تست سرتاسری و ۱۰۶ تست امنیتی شارکوت تا ۲۴۸ تست مینی‌روب و ۳۳۹ تست سیگنال.</p>
+
+          <article class="p-card p-tests" data-reveal>
+            <header class="p-head"><span class="p-idx" dir="ltr">03</span><span class="p-tag">تست خودکار</span><span class="p-mono" dir="ltr">AUTOMATED TESTS</span></header>
+            <div class="p-big">
+              <strong><span data-count="500">۵۰۰</span><i>+</i></strong>
+              <span>تست خودکار در پروژه‌ها؛ منطق جدا از سرویس‌های بیرونی تست می‌شود</span>
+            </div>
+            <div class="p-test-list">
+              <div class="p-test-row">
+                <div class="p-test-top"><span>ربات سیگنال معاملاتی</span><b>۳۳۹</b></div>
+                <div class="p-bar p-bar-sage"><i style="--v:100"></i></div>
+              </div>
+              <div class="p-test-row">
+                <div class="p-test-top"><span>مینی‌روب تلگرام</span><b>۲۴۸</b></div>
+                <div class="p-bar p-bar-sage"><i style="--v:73"></i></div>
+              </div>
+              <div class="p-test-row">
+                <div class="p-test-top"><span>شارکوت — تست امنیتی</span><b>۱۰۶</b></div>
+                <div class="p-bar p-bar-sage"><i style="--v:31"></i></div>
+              </div>
+              <div class="p-test-row">
+                <div class="p-test-top"><span>شارکوت — تست سرتاسری</span><b>۹۹</b></div>
+                <div class="p-bar p-bar-sage"><i style="--v:29"></i></div>
+              </div>
+            </div>
           </article>
-          <article class="impact-item reveal">
-            <span class="impact-idx" dir="ltr">04</span>
-            <strong class="impact-val" data-count="29">۲۹</strong>
-            <h3>مخزن عمومی در گیت‌هاب</h3>
-            <p>کد، مستندات و تاریخچه‌ی واقعی پروژه‌ها؛ برای بررسی، قبل از سپردن هر کاری.</p>
+
+          <article class="p-card p-repos" data-reveal>
+            <header class="p-head"><span class="p-idx" dir="ltr">04</span><span class="p-tag">گیت‌هاب</span></header>
+            <div class="p-big">
+              <strong><span data-count="29">۲۹</span></strong>
+              <span>مخزن عمومی؛ کد، مستندات و تاریخچه‌ی واقعی پروژه‌ها</span>
+            </div>
+            <div class="repo-grid" id="repo-grid" aria-hidden="true"></div>
+            <a class="p-link" href="https://github.com/arshiaeliasy" target="_blank" rel="noopener noreferrer"><svg class="ico" aria-hidden="true"><use href="#i-github"/></svg><span>بررسی کدها در گیت‌هاب</span><svg class="ico" aria-hidden="true"><use href="#i-up-right"/></svg></a>
           </article>
+
+          <div class="p-strip" data-reveal>
+            <div class="p-strip-item"><b>۱۱</b><span>بات مستقل تلگرام</span></div>
+            <div class="p-strip-item"><b>۲٬۳۰۰</b><span>سؤال در ۱۲ دسته</span></div>
+            <div class="p-strip-item"><b>۱۲۵</b><span>بخش ایندکس‌شده در شارکوت</span></div>
+            <div class="p-strip-item"><b>۱۹</b><span>درس علوم پایه</span></div>
+            <div class="p-strip-item"><b>۱۴</b><span>دوره‌ی کارآموزی</span></div>
+            <div class="p-strip-item"><b>۱۵<i>+</i></b><span>پروژه‌ی مستقل</span></div>
+          </div>
         </div>
-        <div class="impact-foot reveal">
+
+        <div class="proof-foot" data-reveal>
           <p class="impact-note"><svg class="ico" aria-hidden="true"><use href="#i-asterisk"/></svg><span>روش ارزیابی هر عدد را شفاف توضیح می‌دهم؛ حتی جاهایی که نتیجه به نفع بزرگنمایی نیست.</span></p>
-          <a class="link-underline link-light" href="https://github.com/arshiaeliasy" target="_blank" rel="noopener noreferrer"><span>بررسی کدها در گیت‌هاب</span><svg class="ico" aria-hidden="true"><use href="#i-up-right"/></svg></a>
+          <a class="link-underline link-light" href="https://github.com/arshiaeliasy" target="_blank" rel="noopener noreferrer"><span>دیدن همه‌ی مخزن‌ها</span><svg class="ico" aria-hidden="true"><use href="#i-up-right"/></svg></a>
         </div>
       </div>
     </section>
 
     <section class="services section" id="services" aria-labelledby="services-title">
       <div class="wrap">
-        <header class="sec-head reveal">
+        <header class="sec-head" data-reveal>
           <p class="kicker"><span class="kicker-num" dir="ltr">03</span><span>چه کاری از من برمی‌آید؟</span><span class="kicker-line" aria-hidden="true"></span><span class="kicker-en" dir="ltr">WHAT I BUILD</span></p>
           <div class="sec-head-grid">
             <h2 id="services-title">از ایده تا محصولی که <span class="hl">کار می‌کند.</span></h2>
@@ -465,32 +571,44 @@
           </div>
         </header>
         <div class="service-grid">
-          <article class="service reveal">
-            <div class="service-top"><span class="service-num" dir="ltr">01</span><span class="service-en" dir="ltr">TELEGRAM &amp; AUTOMATION</span><span class="service-arrow" aria-hidden="true"><svg class="ico"><use href="#i-chevron-left"/></svg></span></div>
+          <article class="service-card" data-tilt data-reveal>
+            <div class="sc-top"><span class="sc-num" dir="ltr">01</span><span class="sc-en" dir="ltr">TELEGRAM &amp; AUTOMATION</span></div>
+            <div class="sc-art" aria-hidden="true">
+              <svg viewBox="0 0 72 72"><circle cx="36" cy="36" r="26" class="sc-art-stroke"/><path d="M22 37l28-13-7 27-8-9-6 5 1-9z" class="sc-art-fill"/></svg>
+            </div>
             <h3>بات تلگرام و خودکارسازی</h3>
             <p>بات‌های اختصاصی برای دانلود و پردازش فایل، جریان‌های چندمرحله‌ای، بازی و گزارش‌گیری؛ با کنترل هم‌زمانی، سهمیه و محدودیت نرخ.</p>
-            <ul class="service-tags"><li>Python</li><li>Telegram Bot API</li><li>asyncio</li><li>SQLite</li></ul>
+            <ul class="sc-tags"><li>Python</li><li>Telegram Bot API</li><li>asyncio</li><li>SQLite</li></ul>
           </article>
-          <article class="service reveal">
-            <div class="service-top"><span class="service-num" dir="ltr">02</span><span class="service-en" dir="ltr">BACKEND &amp; API</span><span class="service-arrow" aria-hidden="true"><svg class="ico"><use href="#i-chevron-left"/></svg></span></div>
+          <article class="service-card" data-tilt data-reveal>
+            <div class="sc-top"><span class="sc-num" dir="ltr">02</span><span class="sc-en" dir="ltr">BACKEND &amp; API</span></div>
+            <div class="sc-art" aria-hidden="true">
+              <svg viewBox="0 0 72 72"><rect x="14" y="16" width="44" height="12" rx="3" class="sc-art-stroke"/><rect x="14" y="30" width="44" height="12" rx="3" class="sc-art-stroke"/><rect x="14" y="44" width="44" height="12" rx="3" class="sc-art-fill"/></svg>
+            </div>
             <h3>بک‌اند، API و پنل مدیریت</h3>
             <p>API اختصاصی، احراز هویت امن با کوکی <bdi dir="ltr">HttpOnly</bdi>، طراحی پایگاه داده و پنل مدیریت؛ مناسب سامانه‌های فارسی با تقویم شمسی و جست‌وجوی فارسی.</p>
-            <ul class="service-tags"><li>Node.js</li><li>SQLite</li><li>Supabase</li><li>REST API</li></ul>
+            <ul class="sc-tags"><li>Node.js</li><li>SQLite</li><li>Supabase</li><li>REST API</li></ul>
           </article>
-          <article class="service reveal">
-            <div class="service-top"><span class="service-num" dir="ltr">03</span><span class="service-en" dir="ltr">APPLIED AI</span><span class="service-arrow" aria-hidden="true"><svg class="ico"><use href="#i-chevron-left"/></svg></span></div>
+          <article class="service-card" data-tilt data-reveal>
+            <div class="sc-top"><span class="sc-num" dir="ltr">03</span><span class="sc-en" dir="ltr">APPLIED AI</span></div>
+            <div class="sc-art" aria-hidden="true">
+              <svg viewBox="0 0 72 72"><circle cx="24" cy="24" r="7" class="sc-art-fill"/><circle cx="48" cy="22" r="6" class="sc-art-stroke"/><circle cx="36" cy="38" r="8" class="sc-art-stroke"/><circle cx="20" cy="52" r="6" class="sc-art-stroke"/><circle cx="50" cy="50" r="7" class="sc-art-fill"/><path d="M29 28l6 4m8-4l-5 5M28 44l-4 4m14-6l6 4" class="sc-art-stroke"/></svg>
+            </div>
             <h3>هوش مصنوعی کاربردی</h3>
             <p>الگوریتم‌های جست‌وجو و بهینه‌سازی، یادگیری تقویتی، بینایی ماشین و پردازش متن؛ همراه با ارزیابی قابل اندازه‌گیری و گزارش شفاف نتایج.</p>
-            <ul class="service-tags"><li>Python</li><li>TensorFlow</li><li>NumPy</li><li>OpenCV</li></ul>
+            <ul class="sc-tags"><li>Python</li><li>TensorFlow</li><li>NumPy</li><li>OpenCV</li></ul>
           </article>
-          <article class="service reveal">
-            <div class="service-top"><span class="service-num" dir="ltr">04</span><span class="service-en" dir="ltr">WEB TOOLS &amp; PWA</span><span class="service-arrow" aria-hidden="true"><svg class="ico"><use href="#i-chevron-left"/></svg></span></div>
+          <article class="service-card" data-tilt data-reveal>
+            <div class="sc-top"><span class="sc-num" dir="ltr">04</span><span class="sc-en" dir="ltr">WEB TOOLS &amp; PWA</span></div>
+            <div class="sc-art" aria-hidden="true">
+              <svg viewBox="0 0 72 72"><rect x="12" y="18" width="48" height="36" rx="4" class="sc-art-stroke"/><path d="M12 28h48" class="sc-art-stroke"/><circle cx="20" cy="23" r="1.8" class="sc-art-fill"/><circle cx="27" cy="23" r="1.8" class="sc-art-fill"/><path d="M24 38h24M24 45h15" class="sc-art-stroke"/></svg>
+            </div>
             <h3>ابزار وب سبک و آفلاین</h3>
             <p>محاسبه‌گر، داشبورد و فرم‌های پیچیده‌ی بدون سرور که آفلاین هم کار می‌کنند؛ با پشتیبانی از ارقام فارسی و خروجی <bdi dir="ltr">JSON</bdi> و <bdi dir="ltr">CSV</bdi>.</p>
-            <ul class="service-tags"><li>JavaScript</li><li>PWA</li><li>localStorage</li><li>RTL</li></ul>
+            <ul class="sc-tags"><li>JavaScript</li><li>PWA</li><li>localStorage</li><li>RTL</li></ul>
           </article>
         </div>
-        <div class="services-bar reveal">
+        <div class="services-bar" data-reveal>
           <p><strong>پروژه‌ی نیمه‌کاره داری؟</strong> می‌توانم آن را بازسازی، تکمیل و مستند کنم تا دوباره قابل استفاده شود.</p>
           <a class="link-underline" href="#contact"><span>توضیح بده چه در ذهن داری</span><svg class="ico" aria-hidden="true"><use href="#i-chevron-left"/></svg></a>
         </div>
@@ -499,42 +617,49 @@
 
     <section class="process" id="process" aria-labelledby="process-title">
       <div class="wrap">
-        <header class="sec-head reveal">
-          <p class="kicker"><span class="kicker-num" dir="ltr">04</span><span>روش کار</span><span class="kicker-line" aria-hidden="true"></span><span class="kicker-en" dir="ltr">HOW I WORK</span></p>
+        <header class="sec-head sec-head-light" data-reveal>
+          <p class="kicker kicker-light"><span class="kicker-num" dir="ltr">04</span><span>روش کار</span><span class="kicker-line" aria-hidden="true"></span><span class="kicker-en" dir="ltr">HOW I WORK</span></p>
           <div class="sec-head-grid">
-            <h2 id="process-title">مسیر روشن، از پیام اول تا <span class="hl-dark">تحویل.</span></h2>
+            <h2 id="process-title">مسیر روشن، از پیام اول تا <span class="hl hl-butter">تحویل.</span></h2>
             <p class="sec-lead">یک نسخه‌ی پایه‌ی قابل‌استفاده، زودتر از یک وعده‌ی کامل به دستت می‌رسد؛ بعد با هم دقیق‌ترش می‌کنیم.</p>
           </div>
         </header>
-        <ol class="steps">
-          <li class="step reveal">
-            <span class="step-num" dir="ltr">01</span>
-            <h3>مسئله را می‌شنوم</h3>
-            <p>مسئله را ساده توضیح می‌دهی؛ همان روز پاسخ می‌دهم و صادقانه می‌گویم چه چیزی ممکن است و چه چیزی نه.</p>
-            <span class="step-tag" dir="ltr">LISTEN &amp; SCOPE</span>
-          </li>
-          <li class="step reveal">
-            <span class="step-num" dir="ltr">02</span>
-            <h3>نسخه‌ی پایه را می‌سازم</h3>
-            <p>اول یک نسخه‌ی قابل‌استفاده می‌بینی تا زودتر بازخورد بگیری؛ بعد با هم کاملش می‌کنیم.</p>
-            <span class="step-tag" dir="ltr">WORKING PROTOTYPE</span>
-          </li>
-          <li class="step reveal">
-            <span class="step-num" dir="ltr">03</span>
-            <h3>مرحله‌ای جلو می‌رویم</h3>
-            <p>کد ماژولار، تست‌شده و مستند؛ در تمام پروژه در دسترس هستم و به زمان‌بندی پایبندم.</p>
-            <span class="step-tag" dir="ltr">BUILD &amp; TEST</span>
-          </li>
-          <li class="step reveal">
-            <span class="step-num" dir="ltr">04</span>
-            <h3>تحویل، بدون وابستگی</h3>
-            <p>پروژه را طوری تحویل می‌دهم که راه‌اندازی مجدد و تغییرش به من وابسته نباشد؛ کد و مستندات متعلق به توست.</p>
-            <span class="step-tag" dir="ltr">HANDOVER</span>
-          </li>
-        </ol>
-        <div class="process-foot reveal">
+        <div class="process-track" id="process-track">
+          <div class="process-line" aria-hidden="true"><i id="process-line-fill"></i></div>
+          <ol class="steps">
+            <li class="step" data-reveal>
+              <span class="step-node" aria-hidden="true"><i></i></span>
+              <span class="step-num" dir="ltr">01</span>
+              <h3>مسئله را می‌شنوم</h3>
+              <p>مسئله را ساده توضیح می‌دهی؛ همان روز پاسخ می‌دهم و صادقانه می‌گویم چه چیزی ممکن است و چه چیزی نه.</p>
+              <span class="step-tag" dir="ltr">LISTEN &amp; SCOPE</span>
+            </li>
+            <li class="step" data-reveal>
+              <span class="step-node" aria-hidden="true"><i></i></span>
+              <span class="step-num" dir="ltr">02</span>
+              <h3>نسخه‌ی پایه را می‌سازم</h3>
+              <p>اول یک نسخه‌ی قابل‌استفاده می‌بینی تا زودتر بازخورد بگیری؛ بعد با هم کاملش می‌کنیم.</p>
+              <span class="step-tag" dir="ltr">WORKING PROTOTYPE</span>
+            </li>
+            <li class="step" data-reveal>
+              <span class="step-node" aria-hidden="true"><i></i></span>
+              <span class="step-num" dir="ltr">03</span>
+              <h3>مرحله‌ای جلو می‌رویم</h3>
+              <p>کد ماژولار، تست‌شده و مستند؛ در تمام پروژه در دسترس هستم و به زمان‌بندی پایبندم.</p>
+              <span class="step-tag" dir="ltr">BUILD &amp; TEST</span>
+            </li>
+            <li class="step" data-reveal>
+              <span class="step-node" aria-hidden="true"><i></i></span>
+              <span class="step-num" dir="ltr">04</span>
+              <h3>تحویل، بدون وابستگی</h3>
+              <p>پروژه را طوری تحویل می‌دهم که راه‌اندازی مجدد و تغییرش به من وابسته نباشد؛ کد و مستندات متعلق به توست.</p>
+              <span class="step-tag" dir="ltr">HANDOVER</span>
+            </li>
+          </ol>
+        </div>
+        <div class="process-foot" data-reveal>
           <p><svg class="ico" aria-hidden="true"><use href="#i-asterisk"/></svg><span>سؤال اول را راحت بپرس؛ حتی اگر جواب «این پروژه به تو نمی‌خورد» باشد، همان را صادقانه می‌گویم.</span></p>
-          <a class="btn btn-dark" href="#contact"><span>شروع یک گفت‌وگو</span><svg class="ico" aria-hidden="true"><use href="#i-chevron-left"/></svg></a>
+          <a class="btn btn-butter" href="#contact" data-magnetic><span>شروع یک گفت‌وگو</span><svg class="ico" aria-hidden="true"><use href="#i-chevron-left"/></svg></a>
         </div>
       </div>
     </section>
@@ -542,169 +667,165 @@
     <section class="about section" id="about" aria-labelledby="about-title">
       <div class="wrap about-grid">
         <div class="about-main">
-          <header class="sec-head sec-head-tight reveal">
+          <header class="sec-head sec-head-tight" data-reveal>
             <p class="kicker"><span class="kicker-num" dir="ltr">05</span><span>کمی درباره‌ی من</span><span class="kicker-line" aria-hidden="true"></span><span class="kicker-en" dir="ltr">ABOUT ME</span></p>
             <h2 id="about-title">بین پزشکی و کد، دنبال یک چیز بودم: <span class="hl">حل مسئله.</span></h2>
           </header>
-          <div class="about-copy reveal">
+          <div class="about-copy" data-reveal>
             <p>پزشکی به من یاد داده دقیق‌تر بپرسم، به جزئیات توجه کنم و قبل از تصمیم گرفتن، مسئله را واقعاً بفهمم. برنامه‌نویسی ابزاری است که با آن همین دقت را به چیزی قابل‌استفاده تبدیل می‌کنم: یک سامانه‌ی نوبت‌دهی، یک پلتفرم آموزشی یا عاملی که تصمیم می‌گیرد.</p>
             <p>بیش از ۱۵ پروژه‌ی مستقل ساخته‌ام؛ از وب‌اپ و بات تلگرام تا یادگیری ماشین. برایم فقط «کار کردن» کافی نیست: تست، امنیت، مستندات و تجربه‌ی درست فارسی، بخشی از خود محصول‌اند.</p>
           </div>
-          <div class="edu-grid reveal">
-            <article class="edu">
+          <div class="edu-grid">
+            <article class="edu-card" data-reveal>
               <span class="edu-tag">تحصیلات</span>
               <h3>دکترای پزشکی</h3>
               <p>دانشگاه علوم پزشکی ارومیه</p>
               <span class="edu-note"><i aria-hidden="true"></i>در حال تحصیل</span>
             </article>
-            <article class="edu">
+            <article class="edu-card" data-reveal>
               <span class="edu-tag">یادگیری مستمر</span>
               <h3>دوره‌های <bdi dir="ltr">CS50</bdi></h3>
               <p>دانشگاه هاروارد: <bdi dir="ltr">CS50x</bdi>، <bdi dir="ltr">CS50P</bdi> و <bdi dir="ltr">CS50W</bdi></p>
+              <div class="edu-chips" aria-hidden="true"><span dir="ltr">CS50x</span><span dir="ltr">CS50P</span><span dir="ltr">CS50W</span></div>
               <a class="inline-link" href="https://cs50.harvard.edu/certificates/47db6ae1-c90c-479f-ac80-2224866e0c38" target="_blank" rel="noopener noreferrer"><span>مشاهده‌ی مدرک <bdi dir="ltr">CS50x</bdi></span><svg class="ico" aria-hidden="true"><use href="#i-up-right"/></svg></a>
             </article>
           </div>
-          <div class="toolkit reveal">
+          <div class="toolkit" data-reveal>
             <h3 class="toolkit-title"><span>جعبه‌ابزار روزمره</span><span class="toolkit-note">ابزار را با خروجی می‌سنجم، نه با درصد.</span></h3>
             <ul class="chips">
-              <li>Python</li><li>JavaScript</li><li>Node.js</li><li>Django</li><li>SQLite</li><li>Supabase</li><li>TensorFlow</li><li>NumPy</li><li>OpenCV</li><li>Git</li><li>unittest</li><li>PWA</li><li>RTL</li>
+              <li dir="ltr">Python</li><li dir="ltr">JavaScript</li><li dir="ltr">Node.js</li><li dir="ltr">Django</li><li dir="ltr">SQLite</li><li dir="ltr">Supabase</li><li dir="ltr">TensorFlow</li><li dir="ltr">NumPy</li><li dir="ltr">OpenCV</li><li dir="ltr">Git</li><li dir="ltr">unittest</li><li dir="ltr">PWA</li><li dir="ltr">RTL</li>
             </ul>
           </div>
         </div>
 
-        <aside class="about-card reveal" aria-label="معرفی کوتاه ارشیا الیاسی">
-          <div class="about-card-top"><span dir="ltr">AE / 2026</span><span>ارومیه، ایران</span></div>
-          <div class="cube-wrap" aria-hidden="true">
-            <div class="cube">
-              <div class="face f-front">A</div>
-              <div class="face f-back">E</div>
-              <div class="face f-right">/</div>
-              <div class="face f-left">A.</div>
-              <div class="face f-top">•</div>
-              <div class="face f-bottom">E.</div>
-            </div>
-            <div class="cube-shadow"></div>
+        <aside class="about-card" data-tilt data-reveal aria-label="معرفی کوتاه ارشیا الیاسی">
+          <div class="ac-frame">
+            <img src="assets/portrait.jpg" alt="پرتره‌ی ارشیا الیاسی" width="600" height="750" loading="lazy" decoding="async">
+            <span class="ac-corner ac-corner-a" aria-hidden="true"></span>
+            <span class="ac-corner ac-corner-b" aria-hidden="true"></span>
+            <span class="ac-tag ac-tag-top" dir="ltr">PLATE 01 / AE / 2026</span>
+            <span class="ac-tag ac-tag-bot"><i aria-hidden="true"></i>پزشکی × مهندسی</span>
           </div>
-          <div class="about-card-body">
-            <p class="mono-kicker" dir="ltr">MED STUDENT × DEVELOPER</p>
-            <p class="about-card-big">دقیق دیدن،<br>ساده ساختن.</p>
-            <p class="about-card-small">پزشکی و برنامه‌نویسی هر دو از یک جا شروع می‌شوند: فهمیدن مسئله، قبل از نوشتن جواب.</p>
+          <div class="ac-body">
+            <p class="ac-kicker" dir="ltr">MED STUDENT × DEVELOPER</p>
+            <p class="ac-big">دقیق دیدن،<br>ساده ساختن.</p>
+            <p class="ac-small">پزشکی و برنامه‌نویسی هر دو از یک جا شروع می‌شوند: فهمیدن مسئله، قبل از نوشتن جواب.</p>
+            <div class="ac-foot"><span dir="ltr">URMIA · IRAN</span><span dir="ltr">REMOTE / WORLDWIDE</span></div>
           </div>
-          <div class="about-card-foot"><span dir="ltr">URMIA · IRAN</span><span dir="ltr">REMOTE / WORLDWIDE</span></div>
         </aside>
       </div>
     </section>
 
     <section class="archive section" id="archive" aria-labelledby="archive-title">
       <div class="wrap">
-        <header class="sec-head reveal">
-          <p class="kicker"><span class="kicker-num" dir="ltr">06</span><span>آرشیو پروژه‌ها</span><span class="kicker-line" aria-hidden="true"></span><span class="kicker-en" dir="ltr">MORE FROM THE LAB</span></p>
+        <header class="sec-head sec-head-light" data-reveal>
+          <p class="kicker kicker-light"><span class="kicker-num" dir="ltr">06</span><span>آرشیو پروژه‌ها</span><span class="kicker-line" aria-hidden="true"></span><span class="kicker-en" dir="ltr">MORE FROM THE LAB</span></p>
           <div class="sec-head-grid">
-            <h2 id="archive-title">پروژه‌های بیشتر، <span class="hl">همان دقت.</span></h2>
+            <h2 id="archive-title">پروژه‌های بیشتر، <span class="hl hl-butter">همان دقت.</span></h2>
             <p class="sec-lead">این‌ها فقط بخشی از ۲۹ مخزن عمومی‌اند؛ بات‌ها، ابزارهای فارسی و آزمایش‌هایی که هر کدام چیزی به کارنامه‌ام اضافه کرده‌اند.</p>
           </div>
         </header>
         <div class="archive-list">
-          <a class="archive-row reveal" href="https://github.com/arshiaeliasy/telegram-minesweeper-bot" target="_blank" rel="noopener noreferrer">
+          <a class="archive-row" data-reveal href="https://github.com/arshiaeliasy/telegram-minesweeper-bot" target="_blank" rel="noopener noreferrer">
             <span class="archive-idx" dir="ltr">01</span>
             <div class="archive-main"><h3>بات مین‌روب تلگرام <span class="archive-en" dir="ltr">Minesweeper</span></h3><p>دوئل دونفره روی تخته‌ی مشترک، حالت بلیتز و چالش روزانه؛ منطق مستقل از تلگرام با ۲۴۸ تست.</p><span class="archive-stack" dir="ltr">Python · Telegram API · unittest</span></div>
             <span class="archive-type">بات تلگرام</span>
             <span class="archive-arrow" aria-hidden="true"><svg class="ico"><use href="#i-up-right"/></svg></span>
           </a>
-          <a class="archive-row reveal" href="https://github.com/arshiaeliasy/hokm-bot" target="_blank" rel="noopener noreferrer">
+          <a class="archive-row" data-reveal href="https://github.com/arshiaeliasy/hokm-bot" target="_blank" rel="noopener noreferrer">
             <span class="archive-idx" dir="ltr">02</span>
             <div class="archive-main"><h3>بات حکم چهارنفره <span class="archive-en" dir="ltr">Hokm</span></h3><p>حکم کامل چهارنفره با میز زنده، امتیازدهی ماندگار، مدیریت نوبت خودکار و تست‌های خودکار.</p><span class="archive-stack" dir="ltr">Python · Telegram Bot API</span></div>
             <span class="archive-type">بات تلگرام</span>
             <span class="archive-arrow" aria-hidden="true"><svg class="ico"><use href="#i-up-right"/></svg></span>
           </a>
-          <a class="archive-row reveal" href="https://github.com/arshiaeliasy/telegram-quiz-bot" target="_blank" rel="noopener noreferrer">
+          <a class="archive-row" data-reveal href="https://github.com/arshiaeliasy/telegram-quiz-bot" target="_blank" rel="noopener noreferrer">
             <span class="archive-idx" dir="ltr">03</span>
             <div class="archive-main"><h3>بات آزمون تلگرام <span class="archive-en" dir="ltr">Quiz</span></h3><p>بانک سؤال فارسی با ۱۲ دسته و ۲٬۳۰۰ سؤال؛ حالت تک‌نفره و چندنفره (۲ تا ۴ نفر) با امتیازدهی سرعت.</p><span class="archive-stack" dir="ltr">Python · SQLite · Telegram API</span></div>
             <span class="archive-type">بات تلگرام</span>
             <span class="archive-arrow" aria-hidden="true"><svg class="ico"><use href="#i-up-right"/></svg></span>
           </a>
-          <a class="archive-row reveal" href="https://github.com/arshiaeliasy/ytvideo" target="_blank" rel="noopener noreferrer">
+          <a class="archive-row" data-reveal href="https://github.com/arshiaeliasy/ytvideo" target="_blank" rel="noopener noreferrer">
             <span class="archive-idx" dir="ltr">04</span>
             <div class="archive-main"><h3>کارخانه‌ی ویدیوی فارسی <span class="archive-en" dir="ltr">ytvideo</span></h3><p>تبدیل محتوای ساختاریافته به ویدیوی توضیحی با صداگذاری، کارت، کاراکتر، زیرنویس، نوار پیشرفت و تامنیل.</p><span class="archive-stack" dir="ltr">Python · ffmpeg · TTS</span></div>
             <span class="archive-type">ابزار رسانه</span>
             <span class="archive-arrow" aria-hidden="true"><svg class="ico"><use href="#i-up-right"/></svg></span>
           </a>
-          <a class="archive-row reveal" href="https://github.com/arshiaeliasy/trade-signal-bot" target="_blank" rel="noopener noreferrer">
+          <a class="archive-row" data-reveal href="https://github.com/arshiaeliasy/trade-signal-bot" target="_blank" rel="noopener noreferrer">
             <span class="archive-idx" dir="ltr">05</span>
             <div class="archive-main"><h3>ربات سیگنال معاملاتی <span class="archive-en" dir="ltr">Signal</span></h3><p>دریافت قیمت، محاسبه‌ی حجم موقعیت بر پایه‌ی ریسک و اعلان تلگرام یا پیامک؛ بدون ثبت سفارش و بدون کلید صرافی، با ۳۳۹ تست خودکار.</p><span class="archive-stack" dir="ltr">Python · API · unittest</span></div>
             <span class="archive-type">ربات هشدار</span>
             <span class="archive-arrow" aria-hidden="true"><svg class="ico"><use href="#i-up-right"/></svg></span>
           </a>
-          <a class="archive-row reveal" href="https://github.com/arshiaeliasy/cs50w" target="_blank" rel="noopener noreferrer">
+          <a class="archive-row" data-reveal href="https://github.com/arshiaeliasy/cs50w" target="_blank" rel="noopener noreferrer">
             <span class="archive-idx" dir="ltr">06</span>
             <div class="archive-main"><h3>برنامه‌ریز غذای هفتگی <span class="archive-en" dir="ltr">Meal Planner</span></h3><p>مدیریت دستورپخت، کشیدن و رهاکردن وعده‌ها در تقویم هفتگی و ساخت خودکار لیست خرید؛ پروژه‌ی پایانی <bdi dir="ltr">CS50W</bdi>.</p><span class="archive-stack" dir="ltr">Django · SQLite · JavaScript</span></div>
             <span class="archive-type">وب‌اپ</span>
             <span class="archive-arrow" aria-hidden="true"><svg class="ico"><use href="#i-up-right"/></svg></span>
           </a>
-          <a class="archive-row reveal" href="https://github.com/arshiaeliasy/dsh-rtl-fa-plugin" target="_blank" rel="noopener noreferrer">
+          <a class="archive-row" data-reveal href="https://github.com/arshiaeliasy/dsh-rtl-fa-plugin" target="_blank" rel="noopener noreferrer">
             <span class="archive-idx" dir="ltr">07</span>
             <div class="archive-main"><h3>پلاگین فارسی و راست‌به‌چپ <span class="archive-en" dir="ltr">RTL Plugin</span></h3><p>پلاگین نمایش چت و ورودی فارسی راست‌به‌چپ با فونت وزیرمتن برای <bdi dir="ltr">DeepSeek Harness</bdi>؛ نوشتن فارسی، بدون به‌هم‌ریختگی.</p><span class="archive-stack" dir="ltr">JavaScript · CSS · RTL</span></div>
             <span class="archive-type">ابزار فارسی</span>
             <span class="archive-arrow" aria-hidden="true"><svg class="ico"><use href="#i-up-right"/></svg></span>
           </a>
-          <a class="archive-row reveal" href="https://github.com/arshiaeliasy/wp-articles-agent" target="_blank" rel="noopener noreferrer">
+          <a class="archive-row" data-reveal href="https://github.com/arshiaeliasy/wp-articles-agent" target="_blank" rel="noopener noreferrer">
             <span class="archive-idx" dir="ltr">08</span>
             <div class="archive-main"><h3>ایجنت انتشار مقاله <span class="archive-en" dir="ltr">n8n Agent</span></h3><p>ایجنت <bdi dir="ltr">n8n</bdi> برای خلاصه‌سازی، ترجمه و انتشار مقالات وردپرس پس از تأیید ایمیلی؛ خودکارسازی‌ای که منتظر تأیید انسان می‌ماند.</p><span class="archive-stack" dir="ltr">n8n · WordPress · Email</span></div>
             <span class="archive-type">خودکارسازی</span>
             <span class="archive-arrow" aria-hidden="true"><svg class="ico"><use href="#i-up-right"/></svg></span>
           </a>
         </div>
-        <div class="archive-foot reveal">
+        <div class="archive-foot" data-reveal>
           <span>۲۱ مخزن عمومی دیگر هم در گیت‌هاب هست؛ از بازی وب تا ابزارهای فارسی یوتیوب.</span>
-          <a class="link-underline" href="https://github.com/arshiaeliasy?tab=repositories" target="_blank" rel="noopener noreferrer"><span>دیدن همه‌ی مخزن‌ها</span><svg class="ico" aria-hidden="true"><use href="#i-up-right"/></svg></a>
+          <a class="link-underline link-light" href="https://github.com/arshiaeliasy?tab=repositories" target="_blank" rel="noopener noreferrer"><span>دیدن همه‌ی مخزن‌ها</span><svg class="ico" aria-hidden="true"><use href="#i-up-right"/></svg></a>
         </div>
       </div>
     </section>
 
     <section class="faq section" id="faq" aria-labelledby="faq-title">
       <div class="wrap faq-grid">
-        <header class="faq-intro reveal">
-          <p class="kicker"><span class="kicker-num" dir="ltr">07</span><span>سؤال‌های رایج</span><span class="kicker-line" aria-hidden="true"></span></p>
+        <header class="faq-intro" data-reveal>
+          <p class="kicker"><span class="kicker-num" dir="ltr">07</span><span>سؤال‌های رایج</span><span class="kicker-line" aria-hidden="true"></span><span class="kicker-en" dir="ltr">FAQ</span></p>
           <h2 id="faq-title">سؤال‌های <span class="hl">رایج.</span></h2>
           <p class="sec-lead">جواب سوالت اینجا نبود؟ فقط مسئله را در یک ایمیل کوتاه بنویس؛ همان روز جواب می‌دهم.</p>
           <a class="link-underline" href="mailto:arshiaelyasi2@gmail.com"><span>ارسال ایمیل</span><svg class="ico" aria-hidden="true"><use href="#i-chevron-left"/></svg></a>
         </header>
-        <div class="faq-list reveal">
+        <div class="faq-list" data-reveal>
           <details class="faq-item" open>
             <summary><span class="faq-q">چه پروژه‌هایی می‌پذیری؟</span><span class="faq-icon" aria-hidden="true"></span></summary>
-            <div class="faq-a"><p>بات تلگرام، خودکارسازی، بک‌اند و API، وب‌اپ‌های سبک و آفلاین و پروژه‌های کاربردی هوش مصنوعی. اگر مطمئن نیستی پروژه‌ات در کدام دسته است، فقط مسئله را ساده توضیح بده؛ همان روز می‌گویم چه چیزی ممکن است و چه چیزی نه.</p></div>
+            <div class="faq-a"><div><p>بات تلگرام، خودکارسازی، بک‌اند و API، وب‌اپ‌های سبک و آفلاین و پروژه‌های کاربردی هوش مصنوعی. اگر مطمئن نیستی پروژه‌ات در کدام دسته است، فقط مسئله را ساده توضیح بده؛ همان روز می‌گویم چه چیزی ممکن است و چه چیزی نه.</p></div></div>
           </details>
           <details class="faq-item">
             <summary><span class="faq-q">کار چطور تحویل داده می‌شود؟</span><span class="faq-icon" aria-hidden="true"></span></summary>
-            <div class="faq-a"><p>هر پروژه با یک نسخه‌ی پایه‌ی قابل‌استفاده شروع می‌شود تا زودتر بازخورد بگیری؛ بعد مرحله‌ای کامل می‌شود. کد ماژولار، تست‌شده و مستند تحویل می‌دهم تا برای راه‌اندازی مجدد یا تغییر، به من وابسته نمانی.</p></div>
+            <div class="faq-a"><div><p>هر پروژه با یک نسخه‌ی پایه‌ی قابل‌استفاده شروع می‌شود تا زودتر بازخورد بگیری؛ بعد مرحله‌ای کامل می‌شود. کد ماژولار، تست‌شده و مستند تحویل می‌دهم تا برای راه‌اندازی مجدد یا تغییر، به من وابسته نمانی.</p></div></div>
           </details>
           <details class="faq-item">
             <summary><span class="faq-q">برای پروژه‌های فارسی و راست‌به‌چپ تجربه داری؟</span><span class="faq-icon" aria-hidden="true"></span></summary>
-            <div class="faq-a"><p>بله. شارکوت، سامانه‌ی نوبت‌دهی مطب و محاسبه‌گر معدل پزشکی نمونه‌های واقعی‌اند: جست‌وجوی فارسی، تقویم شمسی، مدل سه‌بعدی، ارقام فارسی و چیدمان راست‌به‌چپ، همراه با تست و بررسی تجربه‌ی کاربری.</p></div>
+            <div class="faq-a"><div><p>بله. شارکوت، سامانه‌ی نوبت‌دهی مطب و محاسبه‌گر معدل پزشکی نمونه‌های واقعی‌اند: جست‌وجوی فارسی، تقویم شمسی، مدل سه‌بعدی، ارقام فارسی و چیدمان راست‌به‌چپ، همراه با تست و بررسی تجربه‌ی کاربری.</p></div></div>
           </details>
           <details class="faq-item">
             <summary><span class="faq-q">از تست و امنیت پروژه چطور مطمئن شوم؟</span><span class="faq-icon" aria-hidden="true"></span></summary>
-            <div class="faq-a"><p>برای شارکوت ۹۹ تست سرتاسری و ۱۰۶ تست امنیتی نوشته شده؛ منطق مینی‌روب با ۲۴۸ تست و ربات سیگنال با ۳۳۹ تست پوشش داده شده است. در وب هم امنیت نشست، <bdi dir="ltr">CSRF</bdi>، <bdi dir="ltr">XSS</bdi>، <bdi dir="ltr">IDOR</bdi> و محدودیت نرخ را جداگانه تست می‌کنم و نتیجه را شفاف گزارش می‌دهم.</p></div>
+            <div class="faq-a"><div><p>برای شارکوت ۹۹ تست سرتاسری و ۱۰۶ تست امنیتی نوشته شده؛ منطق مینی‌روب با ۲۴۸ تست و ربات سیگنال با ۳۳۹ تست پوشش داده شده است. در وب هم امنیت نشست، <bdi dir="ltr">CSRF</bdi>، <bdi dir="ltr">XSS</bdi>، <bdi dir="ltr">IDOR</bdi> و محدودیت نرخ را جداگانه تست می‌کنم و نتیجه را شفاف گزارش می‌دهم.</p></div></div>
           </details>
           <details class="faq-item">
             <summary><span class="faq-q">چطور شروع کنیم و چقدر طول می‌کشد؟</span><span class="faq-icon" aria-hidden="true"></span></summary>
-            <div class="faq-a"><p>کافی است ایمیل بزنی یا زنگ بزنی و مسئله را در چند خط توضیح بدهی. همان روز پاسخ اولیه و برآورد زمانی را می‌دهم. زمان‌بندی به دامنه‌ی پروژه بستگی دارد و در تمام مدت کار در دسترس هستم.</p></div>
+            <div class="faq-a"><div><p>کافی است ایمیل بزنی یا زنگ بزنی و مسئله را در چند خط توضیح بدهی. همان روز پاسخ اولیه و برآورد زمانی را می‌دهم. زمان‌بندی به دامنه‌ی پروژه بستگی دارد و در تمام مدت کار در دسترس هستم.</p></div></div>
           </details>
         </div>
       </div>
     </section>
 
-    <section class="folio-bar" aria-labelledby="folio-bar-title">
-      <div class="wrap folio-bar-inner">
-        <div class="folio-bar-copy reveal">
-          <span class="folio-bar-tag" dir="ltr">FULL FOLIO / PDF</span>
-          <h2 id="folio-bar-title">کل این صفحه، همان‌طور که می‌بینی؛ در یک <span class="hl-dark">PDF</span>.</h2>
-          <p>همه‌ی بخش‌ها، پروژه‌ها، تصاویر و جزئیات — با همین طراحی و فونت‌ها. لینک آنلاین رزومه هم پایین همه‌ی صفحه‌ها و در بخش تماس آمده تا فایل را راحت به اشتراک بگذاری.</p>
+    <section class="folio-bar" aria-labelledby="folio-title">
+      <div class="wrap folio-inner">
+        <div class="folio-copy" data-reveal>
+          <span class="folio-tag" dir="ltr">RESUME / PDF / PRINT-READY</span>
+          <h2 id="folio-title">رزومه‌ی متنی، برای وقتی که <span class="folio-hl">PDF</span> لازم داری.</h2>
+          <p>این صفحه‌ی سه‌بعدی همان چیزی است که می‌بینی؛ فایل <bdi dir="ltr">PDF</bdi> هم نسخه‌ی متنی و چاپی رزومه است برای ارسال به کارفرما یا آرشیو. لینک آنلاین این صفحه داخل فایل آمده.</p>
         </div>
-        <div class="folio-bar-side reveal">
-          <a class="btn btn-dark btn-lg folio-bar-btn" href="Arshia-Elyasi-CV.pdf" download><svg class="ico" aria-hidden="true"><use href="#i-download"/></svg><span>دانلود PDF کامل</span><b class="btn-meta" dir="ltr">PDF</b></a>
-          <a class="folio-bar-url" href="https://arshiaeliasy.github.io/resume/" target="_blank" rel="noopener noreferrer" dir="ltr"><span>arshiaeliasy.github.io/resume/</span><svg class="ico" aria-hidden="true"><use href="#i-up-right"/></svg></a>
-          <span class="folio-bar-meta">لینک صفحه داخل PDF هم هست · بدون وابستگی به اینترنت</span>
+        <div class="folio-side" data-reveal>
+          <a class="btn btn-ink btn-lg folio-btn" href="Arshia-Elyasi-CV.pdf" download data-magnetic><svg class="ico" aria-hidden="true"><use href="#i-download"/></svg><span>دانلود رزومه</span><b class="btn-meta" dir="ltr">PDF</b></a>
+          <a class="folio-url" href="https://arshiaeliasy.github.io/resume/" target="_blank" rel="noopener noreferrer" dir="ltr"><span>arshiaeliasy.github.io/resume/</span><svg class="ico" aria-hidden="true"><use href="#i-up-right"/></svg></a>
+          <span class="folio-meta">نسخه‌ی چاپی و متنی · بدون وابستگی به اینترنت</span>
         </div>
       </div>
     </section>
@@ -712,15 +833,15 @@
     <section class="contact" id="contact" aria-labelledby="contact-title">
       <div class="contact-bg" aria-hidden="true"><span dir="ltr">HELLO</span></div>
       <div class="wrap">
-        <header class="contact-head reveal">
+        <header class="contact-head" data-reveal>
           <p class="kicker kicker-light"><span class="kicker-num" dir="ltr">08</span><span>شروع کنیم</span><span class="kicker-line" aria-hidden="true"></span><span class="kicker-en" dir="ltr">GET IN TOUCH</span></p>
           <h2 id="contact-title">یک مسئله‌ی جذاب داری؟<br><span>حرف بزنیم<span class="h1-dot">.</span></span></h2>
         </header>
         <div class="contact-grid">
-          <div class="contact-copy reveal">
+          <div class="contact-copy" data-reveal>
             <p>برای همکاری، ساخت یک محصول یا حتی یک گفت‌وگوی کوتاه درباره‌ی ایده‌ات خوشحال می‌شوم از تو بشنوم. فقط مسئله را ساده توضیح بده؛ بقیه‌اش را با هم مرتب می‌کنیم.</p>
             <div class="contact-actions">
-              <a class="btn btn-primary btn-lg" href="mailto:arshiaelyasi2@gmail.com"><svg class="ico" aria-hidden="true"><use href="#i-mail"/></svg><span>ارسال ایمیل</span></a>
+              <a class="btn btn-coral btn-lg" href="mailto:arshiaelyasi2@gmail.com" data-magnetic><svg class="ico" aria-hidden="true"><use href="#i-mail"/></svg><span>ارسال ایمیل</span></a>
               <a class="btn btn-ghost btn-lg" href="tel:+989144657422"><svg class="ico" aria-hidden="true"><use href="#i-phone"/></svg><span dir="ltr">+98 914 465 7422</span></a>
             </div>
             <ul class="contact-points">
@@ -729,29 +850,59 @@
               <li><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg><span>کد و مستندات، متعلق به تو</span></li>
             </ul>
           </div>
-          <aside class="contact-card reveal" aria-label="اطلاعات تماس">
-            <div class="cc-head"><span dir="ltr">CONTACT CARD / AE</span><span class="cc-stamp">پاسخ همان روز</span></div>
-            <div class="cc-block">
-              <span class="cc-label">ایمیل</span>
-              <a class="cc-email" dir="ltr" href="mailto:arshiaelyasi2@gmail.com">arshiaelyasi2@gmail.com</a>
+          <aside class="contact-card" data-tilt data-reveal aria-label="اطلاعات تماس">
+            <div class="cc-head"><span dir="ltr">CONTACT CARD / AE</span><span class="cc-badge"><i aria-hidden="true"></i>پذیرای پروژه‌ی جدید</span></div>
+            <div class="cc-main">
+              <div class="cc-info">
+                <span class="cc-label">ایمیل</span>
+                <a class="cc-email" dir="ltr" href="mailto:arshiaelyasi2@gmail.com">arshiaelyasi2@gmail.com</a>
+                <dl class="cc-rows">
+                  <div><dt>تلفن</dt><dd><a dir="ltr" href="tel:+989144657422">+98 914 465 7422</a></dd></div>
+                  <div><dt>گیت‌هاب</dt><dd><a dir="ltr" href="https://github.com/arshiaeliasy" target="_blank" rel="noopener noreferrer">github.com/arshiaeliasy</a></dd></div>
+                  <div><dt>موقعیت</dt><dd>ارومیه، آذربایجان غربی — دورکاری</dd></div>
+                </dl>
+              </div>
+              <figure class="cc-qr">
+                <img src="assets/qr-resume.svg" alt="کد QR لینک آنلاین رزومه" width="330" height="330" loading="lazy" decoding="async">
+                <figcaption>اسکن کن؛ رزومه‌ی آنلاین</figcaption>
+              </figure>
             </div>
-            <dl class="cc-rows">
-              <div><dt>تلفن</dt><dd><a dir="ltr" href="tel:+989144657422">+98 914 465 7422</a></dd></div>
-              <div><dt>گیت‌هاب</dt><dd><a dir="ltr" href="https://github.com/arshiaeliasy" target="_blank" rel="noopener noreferrer">github.com/arshiaeliasy</a></dd></div>
-              <div><dt>موقعیت</dt><dd>ارومیه، آذربایجان غربی — دورکاری</dd></div>
-              <div><dt>وضعیت</dt><dd class="cc-open"><i aria-hidden="true"></i>پذیرای پروژه‌ی جدید</dd></div>
-            </dl>
-            <button class="cc-copy" id="copy-email" type="button" data-email="arshiaelyasi2@gmail.com"><svg class="ico" aria-hidden="true"><use href="#i-copy"/></svg><span>کپی ایمیل</span></button>
+            <div class="cc-foot">
+              <button class="cc-copy" id="copy-email" type="button" data-email="arshiaelyasi2@gmail.com"><svg class="ico" aria-hidden="true"><use href="#i-copy"/></svg><span>کپی ایمیل</span></button>
+              <a class="cc-url" href="https://arshiaeliasy.github.io/resume/" target="_blank" rel="noopener noreferrer" dir="ltr"><span>arshiaeliasy.github.io/resume/</span><svg class="ico" aria-hidden="true"><use href="#i-up-right"/></svg></a>
+            </div>
           </aside>
         </div>
       </div>
     </section>
   </main>
 
+  <div class="orbit-zoom" id="orbit-zoom" hidden>
+    <div class="oz-panel" role="dialog" aria-modal="true" aria-labelledby="oz-title" aria-describedby="oz-desc" tabindex="-1">
+      <div class="oz-info">
+        <div class="dc-top"><span class="dc-num" id="oz-num" dir="ltr"></span><span class="dc-cat" id="oz-cat"></span></div>
+        <h2 class="dc-title" id="oz-title"></h2>
+        <p class="dc-en" id="oz-en" dir="ltr"></p>
+        <p class="dc-desc" id="oz-desc"></p>
+        <ul class="dc-points" id="oz-points"></ul>
+        <div class="dc-stats" id="oz-stats"></div>
+        <div class="oz-actions" id="oz-actions"></div>
+      </div>
+      <div class="oz-media">
+        <div class="dc-frame" id="oz-frame">
+          <div class="dc-bar"><span class="dc-dots" aria-hidden="true"><i></i><i></i><i></i></span><span class="dc-url" id="oz-url" dir="ltr"></span><span class="dc-live" id="oz-live" dir="ltr"></span></div>
+          <div class="dc-shot" id="oz-shot"><img id="oz-img" src="assets/work-charcot.jpg" alt="" width="1280" height="1120" decoding="async"></div>
+        </div>
+        <span class="dc-chip oz-chip" id="oz-chip"></span>
+      </div>
+    </div>
+  </div>
+  <button class="oz-close" id="oz-close" type="button" aria-label="بستن بزرگ‌نمایی پروژه"><svg class="ico" aria-hidden="true"><use href="#i-close"/></svg></button>
+
   <footer class="site-footer">
     <div class="wrap footer-inner">
       <a class="brand brand-footer" href="#top" aria-label="ارشیا الیاسی — بازگشت به ابتدای صفحه">
-        <span class="brand-mark" aria-hidden="true">AE<i></i></span>
+        <span class="brand-mark" aria-hidden="true"><b>AE</b><i></i></span>
         <span class="brand-text"><strong>ارشیا الیاسی</strong><small>توسعه‌دهنده‌ی پایتون و هوش مصنوعی</small></span>
       </a>
       <p class="footer-note">ساخته‌شده با دقت، نه فقط کد. <span dir="ltr">© 2026 Arshia Elyasi</span></p>
@@ -760,7 +911,7 @@
         <a href="#services">خدمات</a>
         <a href="#faq">سؤال‌ها</a>
         <a href="#contact">تماس</a>
-        <a class="footer-pdf" href="Arshia-Elyasi-CV.pdf" download><svg class="ico" aria-hidden="true"><use href="#i-download"/></svg><span>PDF کامل</span></a>
+        <a class="footer-pdf" href="Arshia-Elyasi-CV.pdf" download><svg class="ico" aria-hidden="true"><use href="#i-download"/></svg><span>رزومه PDF</span></a>
         <a class="to-top" href="#top" aria-label="بازگشت به بالای صفحه"><svg class="ico" aria-hidden="true"><use href="#i-chevron-up"/></svg></a>
       </div>
     </div>
